@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:38:47.035732+00:00",
+  "updatedAt": "2026-11-28T21:38:43.877739+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -2413,7 +2413,7 @@
       "id": "TBB8FXD",
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBB8FXD",
       "status": "In the hands of SPS_BG.",
-      "distanceMiles": 1696.9,
+      "distanceMiles": 1708.9,
       "logs": [
         {
           "id": "TL27G0G4K",
@@ -2773,6 +2773,21 @@
           "cacheUrl": "https://www.geocaching.com/geocache/GCBQAAH",
           "location": "Sachsen, Germany",
           "sourceUrl": "https://www.geocaching.com/live/log/TL285HD87",
+          "lat": 50.9295798,
+          "lon": 13.4585052,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Sachsen%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL286ZATD",
+          "date": "2026-11-28",
+          "type": "Visited",
+          "text": "",
+          "event": "SPS_BG took it to 7. Treuener Budenzauber",
+          "cacheName": "7. Treuener Budenzauber",
+          "cacheUrl": "https://www.geocaching.com/geocache/GCBWJ55",
+          "location": "Sachsen, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL286ZATD",
           "lat": 50.9295798,
           "lon": 13.4585052,
           "precision": "Approximate city / region center, not cache coordinates",
