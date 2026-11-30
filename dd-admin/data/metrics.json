@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T02:00:34Z",
-  "generatedAtHuman": "Nov 29, 2026 at 06:00 PM PST",
+  "generatedAt": "2026-11-30T05:00:36Z",
+  "generatedAtHuman": "Nov 29, 2026 at 09:00 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 89,
     "launchUsers": 85,
-    "active7": 0,
+    "active7": 1,
     "active30": 8,
     "premium": 20,
     "paidSubscribers": 8,
     "grantedPremium": 12,
     "retainedUsers": 20,
-    "insights30": 19,
-    "entries30": 32,
+    "insights30": 20,
+    "entries30": 34,
     "cardImages30": 14
   },
   "users": [
@@ -399,11 +399,11 @@
       "displayName": "Erica Joub\u00e9rt",
       "email": "28vvv4r8sh@privaterelay.appleid.com",
       "createdAt": "2026-05-22T02:29:56Z",
-      "lastLoginAt": "2026-11-21T03:30:45Z",
-      "lastActiveAt": "2026-11-21T03:30:45Z",
+      "lastLoginAt": "2026-11-30T02:06:26Z",
+      "lastActiveAt": "2026-11-30T02:06:26Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
-      "insights30": 4,
+      "insights30": 5,
       "cardImages30": 4,
       "retained": true
     },
@@ -1346,7 +1346,7 @@
       {
         "date": "2026-11-29",
         "label": "Nov 29",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-11-30",
