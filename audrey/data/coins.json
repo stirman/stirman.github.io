@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:38:42.348872+00:00",
+  "updatedAt": "2026-12-01T19:38:56.418852+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -2413,7 +2413,7 @@
       "id": "TBB8FXD",
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBB8FXD",
       "status": "In the hands of SPS_BG.",
-      "distanceMiles": 1708.9,
+      "distanceMiles": 1713.8,
       "logs": [
         {
           "id": "TL27G0G4K",
@@ -2788,6 +2788,21 @@
           "cacheUrl": "https://www.geocaching.com/geocache/GCBWJ55",
           "location": "Sachsen, Germany",
           "sourceUrl": "https://www.geocaching.com/live/log/TL286ZATD",
+          "lat": 50.9295798,
+          "lon": 13.4585052,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Sachsen%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL287K3A1",
+          "date": "2026-12-01",
+          "type": "Visited",
+          "text": "",
+          "event": "SPS_BG took it to Auerbacher Weihnachtsmarkt 2026",
+          "cacheName": "Auerbacher Weihnachtsmarkt 2026",
+          "cacheUrl": "https://www.geocaching.com/geocache/GCBYM58",
+          "location": "Sachsen, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL287K3A1",
           "lat": 50.9295798,
           "lon": 13.4585052,
           "precision": "Approximate city / region center, not cache coordinates",
