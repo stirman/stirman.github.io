@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:38:50.479356+00:00",
+  "updatedAt": "2026-12-02T06:38:34.907654+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -3006,7 +3006,7 @@
       "name": "Audrey’s Heart",
       "color": "#d4a017",
       "status": "In the hands of Dadin91.",
-      "distanceMiles": 8141.2,
+      "distanceMiles": 8253.6,
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBBFVPE",
       "logs": [
         {
@@ -3107,6 +3107,21 @@
           "cacheUrl": "https://www.geocaching.com/geocache/GCBF4MQ",
           "location": "Thailand",
           "sourceUrl": "https://www.geocaching.com/live/log/TL286TKFW",
+          "lat": 14.8971921,
+          "lon": 100.83273,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Thailand&format=json&limit=1"
+        },
+        {
+          "id": "TL287MMY7",
+          "date": "2026-12-02",
+          "type": "Visited",
+          "text": "",
+          "event": "Dadin91 took it to Neilson Hays Library",
+          "cacheName": "Neilson Hays Library",
+          "cacheUrl": "https://www.geocaching.com/geocache/GC2KCMT",
+          "location": "Thailand",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL287MMY7",
           "lat": 14.8971921,
           "lon": 100.83273,
           "precision": "Approximate city / region center, not cache coordinates",
