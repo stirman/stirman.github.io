@@ -1,28 +1,22 @@
 {
   "due_soon": [
     {
-      "course": "English 1",
-      "due": "Wed 12/2",
-      "name": "\"The Judge's House\" Worksheet",
-      "points": null
-    },
-    {
-      "course": "Physics in the Universe 1",
-      "due": "Wed 12/2",
-      "name": "TOC 38: Why Do Stars Change? + Creative Summary",
-      "points": null
-    },
-    {
-      "course": "Life Lab",
-      "due": "Thu 12/3",
-      "name": "Unit 4-Sexual Health Test",
-      "points": 40
-    },
-    {
       "course": "Life Lab",
       "due": "Thu 12/3",
       "name": "Unit 4-Sexual Health Packet",
       "points": 40
+    },
+    {
+      "course": "Life Lab",
+      "due": "Thu 12/3",
+      "name": "Effects of Drugs/Alcohol on the Adolescent Brain",
+      "points": 10
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "due": "Fri 12/4",
+      "name": "Quiz 5: Gravity, Fusion & Life Cycle of Stars",
+      "points": 5
     }
   ],
   "grade_history": [
@@ -530,6 +524,31 @@
       "course": "Physics in the Universe 1",
       "date": "2026-12-02",
       "percent": 77.98
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-03",
+      "percent": 91.72
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-03",
+      "percent": 79.74
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-03",
+      "percent": 74.67
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-03",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-03",
+      "percent": 83.3
     }
   ],
   "grades": [
@@ -547,8 +566,8 @@
     },
     {
       "course": "Life Lab",
-      "letter": "B-",
-      "percent": 81.08,
+      "letter": "C",
+      "percent": 74.67,
       "source": "Canvas"
     },
     {
@@ -564,8 +583,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-02",
-  "last_updated_display": "Wed Dec 2, 2026",
+  "last_updated": "2026-12-03",
+  "last_updated_display": "Thu Dec 3, 2026",
   "missing": [
     {
       "course": "Life Lab",
@@ -580,10 +599,15 @@
     {
       "course": "Physics in the Universe 1",
       "due": "11/4",
-      "name": "Notes: Wave Sources and Wave Types"
+      "name": "Notes: Wave Sources in Motion - Doppler + Redshift"
     }
   ],
   "recently_graded": [
+    {
+      "course": "Life Lab",
+      "name": "Unit 4-Sexual Health Test",
+      "score": "18/40"
+    },
     {
       "course": "Algebra 1",
       "name": "#38 Systems of Linear Inequalities",
