@@ -1,1 +1,606 @@
-{"due_soon":[{"course":"English 1","due":"Wed 12/2","name":"\"The Judge's House\" Worksheet","points":null},{"course":"Physics in the Universe 1","due":"Wed 12/2","name":"TOC 38: Why Do Stars Change? + Creative Summary","points":null},{"course":"Life Lab","due":"Thu 12/3","name":"Unit 4-Sexual Health Test","points":40},{"course":"Life Lab","due":"Thu 12/3","name":"Unit 4-Sexual Health Packet","points":40}],"grades":[{"course":"Algebra 1","letter":"A-","percent":91.72,"source":"Canvas"},{"course":"English 1","letter":"C+","percent":79.74,"source":"Canvas"},{"course":"Life Lab","letter":"B-","percent":81.08,"source":"Canvas"},{"course":"Physics in the Universe 1","letter":"C+","percent":77.98,"source":"Canvas"},{"course":"Spanish 3","letter":"B","percent":83.3,"source":"ParentVUE"}],"last_updated":"2026-12-02","last_updated_display":"Wed Dec 2, 2026","missing":[{"course":"Life Lab","due":"8/31","name":"Syllabus Signature"},{"course":"English 1","due":"10/30","name":"Typed Second Draft of Memoir Summative"},{"course":"Physics in the Universe 1","due":"11/4","name":"Notes: Wave Sources and Wave Types"}],"recently_graded":[{"course":"Algebra 1","name":"#38 Systems of Linear Inequalities","score":"5/5"},{"course":"Physics in the Universe 1","name":"Big Bang Quiz","score":"3.2/4"},{"course":"Life Lab","name":"Guy Winch Reading","score":"8.5/10"}],"school":"Tamalpais High School","student":"Cru","term":"S1 2026/27"}
+{
+  "due_soon": [
+    {
+      "course": "English 1",
+      "due": "Wed 12/2",
+      "name": "\"The Judge's House\" Worksheet",
+      "points": null
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "due": "Wed 12/2",
+      "name": "TOC 38: Why Do Stars Change? + Creative Summary",
+      "points": null
+    },
+    {
+      "course": "Life Lab",
+      "due": "Thu 12/3",
+      "name": "Unit 4-Sexual Health Test",
+      "points": 40
+    },
+    {
+      "course": "Life Lab",
+      "due": "Thu 12/3",
+      "name": "Unit 4-Sexual Health Packet",
+      "points": 40
+    }
+  ],
+  "grade_history": [
+    {
+      "course": "Algebra 1",
+      "date": "2026-10-26",
+      "percent": 92.9
+    },
+    {
+      "course": "English 1",
+      "date": "2026-10-26",
+      "percent": 86.6
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-10-26",
+      "percent": 80.5
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-10-26",
+      "percent": 88.0
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-10-28",
+      "percent": 91.09
+    },
+    {
+      "course": "English 1",
+      "date": "2026-10-28",
+      "percent": 86.64
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-10-28",
+      "percent": 80.45
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-10-28",
+      "percent": 88.01
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-02",
+      "percent": 89.01
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-02",
+      "percent": 86.64
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-02",
+      "percent": 80.45
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-02",
+      "percent": 88.01
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-03",
+      "percent": 89.01
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-03",
+      "percent": 86.06
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-03",
+      "percent": 80.45
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-03",
+      "percent": 88.01
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-04",
+      "percent": 89.11
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-04",
+      "percent": 86.06
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-04",
+      "percent": 80.45
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-04",
+      "percent": 88.01
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-05",
+      "percent": 89.11
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-05",
+      "percent": 86.06
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-05",
+      "percent": 80.45
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-05",
+      "percent": 88.01
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-06",
+      "percent": 89.2
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-06",
+      "percent": 86.06
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-06",
+      "percent": 80.45
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-06",
+      "percent": 88.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-09",
+      "percent": 89.2
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-09",
+      "percent": 86.06
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-09",
+      "percent": 70.0
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-09",
+      "percent": 80.58
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-11-09",
+      "percent": 83.3
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-10",
+      "percent": 89.29
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-10",
+      "percent": 86.06
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-10",
+      "percent": 70.0
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-10",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-11",
+      "percent": 89.29
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-11",
+      "percent": 84.34
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-11",
+      "percent": 70.0
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-11",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-12",
+      "percent": 89.29
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-12",
+      "percent": 78.1
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-12",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-12",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-13",
+      "percent": 89.37
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-13",
+      "percent": 78.1
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-13",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-13",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-16",
+      "percent": 89.37
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-16",
+      "percent": 78.1
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-16",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-16",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-17",
+      "percent": 89.37
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-17",
+      "percent": 78.1
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-17",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-17",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-18",
+      "percent": 89.45
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-18",
+      "percent": 78.1
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-18",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-18",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-19",
+      "percent": 89.63
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-19",
+      "percent": 78.1
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-19",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-19",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-20",
+      "percent": 89.71
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-20",
+      "percent": 78.59
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-20",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-20",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-23",
+      "percent": 89.71
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-23",
+      "percent": 78.59
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-23",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-23",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-24",
+      "percent": 89.71
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-24",
+      "percent": 78.59
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-24",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-24",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-25",
+      "percent": 89.71
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-25",
+      "percent": 78.59
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-25",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-25",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-26",
+      "percent": 89.71
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-26",
+      "percent": 78.59
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-26",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-26",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-27",
+      "percent": 89.71
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-27",
+      "percent": 78.59
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-27",
+      "percent": 80.86
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-27",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-11-30",
+      "percent": 89.71
+    },
+    {
+      "course": "English 1",
+      "date": "2026-11-30",
+      "percent": 79.74
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-11-30",
+      "percent": 81.08
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-11-30",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-01",
+      "percent": 91.66
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-01",
+      "percent": 79.74
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-01",
+      "percent": 81.08
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-01",
+      "percent": 77.58
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-02",
+      "percent": 91.72
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-02",
+      "percent": 79.74
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-02",
+      "percent": 81.08
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-02",
+      "percent": 77.98
+    }
+  ],
+  "grades": [
+    {
+      "course": "Algebra 1",
+      "letter": "A-",
+      "percent": 91.72,
+      "source": "Canvas"
+    },
+    {
+      "course": "English 1",
+      "letter": "C+",
+      "percent": 79.74,
+      "source": "Canvas"
+    },
+    {
+      "course": "Life Lab",
+      "letter": "B-",
+      "percent": 81.08,
+      "source": "Canvas"
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "letter": "C+",
+      "percent": 77.98,
+      "source": "Canvas"
+    },
+    {
+      "course": "Spanish 3",
+      "letter": "B",
+      "percent": 83.3,
+      "source": "ParentVUE"
+    }
+  ],
+  "last_updated": "2026-12-02",
+  "last_updated_display": "Wed Dec 2, 2026",
+  "missing": [
+    {
+      "course": "Life Lab",
+      "due": "8/31",
+      "name": "Syllabus Signature"
+    },
+    {
+      "course": "English 1",
+      "due": "10/30",
+      "name": "Typed Second Draft of Memoir Summative"
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "due": "11/4",
+      "name": "Notes: Wave Sources and Wave Types"
+    }
+  ],
+  "recently_graded": [
+    {
+      "course": "Algebra 1",
+      "name": "#38 Systems of Linear Inequalities",
+      "score": "5/5"
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "name": "Big Bang Quiz",
+      "score": "3.2/4"
+    },
+    {
+      "course": "Life Lab",
+      "name": "Guy Winch Reading",
+      "score": "8.5/10"
+    }
+  ],
+  "school": "Tamalpais High School",
+  "student": "Cru",
+  "term": "S1 2026/27"
+}

@@ -10,10 +10,26 @@ data.json and re-runs this script, then commits and pushes.
 import html
 import json
 import os
+from datetime import date
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(HERE, "data.json")
 OUT_PATH = os.path.join(HERE, "index.html")
+
+COURSE_COLORS = {
+    "Algebra 1": "#2563eb",
+    "English 1": "#7c3aed",
+    "Life Lab": "#16a34a",
+    "Physics in the Universe 1": "#d97706",
+    "Spanish 3": "#dc2626",
+}
+COURSE_SHORT = {
+    "Algebra 1": "Algebra 1",
+    "English 1": "English 1",
+    "Life Lab": "Life Lab",
+    "Physics in the Universe 1": "Physics",
+    "Spanish 3": "Spanish 3",
+}
 
 
 def esc(s):
@@ -28,6 +44,94 @@ def bar_class(percent):
     if percent >= 70:
         return "bar-warn"
     return "bar-bad"
+
+
+def chart_svg(data):
+    """Inline SVG line chart: one line per course over the grading period.
+
+    Points come from data['grade_history'] ({date, course, percent}).
+    A course with a single point renders as a dot only, no line.
+    """
+    history = data.get("grade_history", [])
+    if not history:
+        return '<p class="none">No grade history yet.</p>'
+
+    def parse(d):
+        y, m, dd = (int(x) for x in d.split("-"))
+        return date(y, m, dd)
+
+    dates = [parse(h["date"]) for h in history]
+    d0, d1 = min(dates), max(dates)
+    span = max((d1 - d0).days, 1)
+
+    # Plot geometry (viewBox 640x320).
+    W, H = 640, 320
+    ML, MR, MT, MB = 38, 10, 12, 30
+    PW, PH = W - ML - MR, H - MT - MB
+    Y_MIN, Y_MAX = 60.0, 100.0
+
+    def x(d):
+        return ML + (parse(d) - d0).days / span * PW
+
+    def y(pct):
+        return MT + (Y_MAX - pct) / (Y_MAX - Y_MIN) * PH
+
+    # Gridlines + y labels.
+    grid = ""
+    for v in (60, 70, 80, 90, 100):
+        gy = y(v)
+        grid += (f'<line x1="{ML}" y1="{gy:.1f}" x2="{W - MR}" y2="{gy:.1f}" '
+                 f'class="grid"/><text x="{ML - 6}" y="{gy + 4:.1f}" '
+                 f'class="axis" text-anchor="end">{v}%</text>')
+
+    # X ticks: first, last, and three evenly spaced dates.
+    tick_dates = sorted({d0, d1,
+                         d0.fromordinal(d0.toordinal() + span // 4),
+                         d0.fromordinal(d0.toordinal() + span // 2),
+                         d0.fromordinal(d0.toordinal() + 3 * span // 4)})
+    ticks = ""
+    for td in tick_dates:
+        tx = ML + (td - d0).days / span * PW
+        label = td.strftime("%b ") + str(td.day)
+        ticks += (f'<text x="{tx:.1f}" y="{H - 8}" class="axis" '
+                  f'text-anchor="middle">{label}</text>')
+
+    # One series per course, in grade-list order.
+    by_course = {}
+    for h in history:
+        by_course.setdefault(h["course"], []).append(h)
+    order = [g["course"] for g in data["grades"]]
+    order += [c for c in by_course if c not in order]
+
+    series = ""
+    legend = ""
+    for course in order:
+        pts = sorted(by_course.get(course, []), key=lambda h: h["date"])
+        if not pts:
+            continue
+        color = COURSE_COLORS.get(course, "#6b7280")
+        if len(pts) == 1:
+            cx, cy = x(pts[0]["date"]), y(pts[0]["percent"])
+            series += (f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="4.5" fill="{color}">'
+                       f'<title>{esc(course)}: {pts[0]["percent"]:g}% on {pts[0]["date"]}</title></circle>')
+        else:
+            path = " ".join(
+                f"{'M' if i == 0 else 'L'}{x(p['date']):.1f},{y(p['percent']):.1f}"
+                for i, p in enumerate(pts))
+            series += (f'<path d="{path}" fill="none" stroke="{color}" '
+                       f'stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>')
+            for p in pts:
+                series += (f'<circle cx="{x(p["date"]):.1f}" cy="{y(p["percent"]):.1f}" r="2.5" '
+                           f'fill="{color}"><title>{esc(course)}: {p["percent"]:g}% on {p["date"]}</title></circle>')
+        legend += (f'<span class="legend-item"><span class="legend-dot" '
+                   f'style="background:{color}"></span>{esc(COURSE_SHORT.get(course, course))}</span>')
+
+    return (f'<div class="chart-wrap"><svg viewBox="0 0 {W} {H}" role="img" '
+            f'aria-label="Grade trends by course">'
+            f'{grid}{ticks}{series}</svg>'
+            f'<div class="legend">{legend}</div>'
+            f'<p class="chart-note">One point per school-day check. A course with a '
+            f'single reading shows as a dot.</p></div>')
 
 
 def render(data):
@@ -77,6 +181,8 @@ def render(data):
       </li>"""
     if not data["recently_graded"]:
         recent_html = '\n      <li class="none">No newly graded work.</li>'
+
+    chart_html = chart_svg(data)
 
     return f"""<!doctype html>
 <html lang="en">
@@ -147,6 +253,13 @@ def render(data):
   .item-name {{ display: block; }}
   .item-due {{ display: block; font-size: 13px; color: var(--muted); }}
   .none {{ color: var(--muted); }}
+  .chart-wrap svg {{ width: 100%; height: auto; display: block; }}
+  .grid {{ stroke: #eef0f2; stroke-width: 1; }}
+  .axis {{ font-size: 11px; fill: var(--muted); font-family: inherit; }}
+  .legend {{ display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; }}
+  .legend-item {{ font-size: 13px; display: inline-flex; align-items: center; gap: 6px; }}
+  .legend-dot {{ display: inline-block; width: 10px; height: 10px; border-radius: 50%; }}
+  .chart-note {{ font-size: 12px; color: var(--muted); margin: 10px 0 8px; }}
   footer {{ color: var(--muted); font-size: 13px; text-align: center; margin-top: 24px; }}
 </style>
 </head>
@@ -162,6 +275,11 @@ def render(data):
     <h2 id="grades-h"><span class="dot dot-green"></span>Grades</h2>
     <ul>{grades_html}
     </ul>
+  </section>
+
+  <section aria-labelledby="trends-h">
+    <h2 id="trends-h"><span class="dot dot-blue"></span>Grade trends &mdash; S1 2026/27</h2>
+    {chart_html}
   </section>
 
   <section aria-labelledby="missing-h">
