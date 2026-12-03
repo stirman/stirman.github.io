@@ -176,6 +176,53 @@
       row.append(time, track, card); $('timeline').append(row);
     }
   }
+  const gallery = { photos: [], index: -1 };
+  function drawGallery() {
+    const grid = $('gallery-grid'); if (!grid) return;
+    grid.replaceChildren();
+    $('gallery-count').textContent = gallery.photos.length ? `${gallery.photos.length} photos · newest first` : '';
+    gallery.photos.forEach((photo, index) => {
+      const item = element('figure', 'gallery-item'); item.setAttribute('role', 'listitem');
+      const button = element('button', 'gallery-photo'); button.type = 'button';
+      button.setAttribute('aria-label', `Enlarge photo: ${photo.caption || photo.place || 'Journey photo'}`);
+      const img = element('img'); img.src = `./${photo.src}`; img.alt = photo.alt || photo.caption || 'Photo from the journey'; img.loading = 'lazy';
+      button.append(img);
+      const cap = element('figcaption');
+      cap.append(element('span', 'gallery-place', photo.place || 'Somewhere along the way'));
+      cap.append(element('span', 'gallery-kind', photo.kind === 'log' ? 'From the journey' : 'The place'));
+      if (photo.caption) cap.append(element('p', 'gallery-caption', photo.caption));
+      cap.append(element('p', 'gallery-credit', `${photo.dateLabel || ''}${photo.dateLabel && photo.credit ? ' · ' : ''}${photo.credit || ''}`));
+      item.append(button, cap);
+      button.addEventListener('click', () => openLightbox(index));
+      grid.append(item);
+    });
+    if (!gallery.photos.length) grid.append(element('p', 'muted', 'Photos from the journey will appear here.'));
+  }
+  function openLightbox(index) {
+    const photo = gallery.photos[index]; if (!photo) return;
+    gallery.index = index;
+    $('lightbox-img').src = `./${photo.src}`;
+    $('lightbox-img').alt = photo.alt || photo.caption || 'Photo from the journey';
+    $('lightbox-caption').textContent = photo.caption || photo.place || '';
+    $('lightbox-meta').textContent = `${photo.place || ''}${photo.dateLabel ? ` · ${photo.dateLabel}` : ''}${photo.credit ? ` · ${photo.credit}` : ''}`;
+    $('lightbox').hidden = false; document.body.style.overflow = 'hidden';
+    $('lightbox-close').focus();
+  }
+  function closeLightbox() { $('lightbox').hidden = true; document.body.style.overflow = ''; gallery.index = -1; }
+  function stepLightbox(delta) {
+    if (!gallery.photos.length || gallery.index < 0) return;
+    openLightbox((gallery.index + delta + gallery.photos.length) % gallery.photos.length);
+  }
+  async function loadGallery() {
+    try {
+      const response = await fetch(`./data/gallery.json?v=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(15000) });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      if (!data || !Array.isArray(data.photos)) throw new Error('Unexpected gallery format');
+      gallery.photos = data.photos.filter(photo => photo && typeof photo.src === 'string' && photo.src);
+    } catch { gallery.photos = []; }
+    drawGallery();
+  }
   function updateAge(value) {
     const date = dateValue(value);
     if (!date) { $('updated').textContent = 'Data update time unavailable.'; return; }
@@ -224,5 +271,15 @@
     }
   }
   $('reset').addEventListener('click', () => select(null));
-  initMap(); load();
+  $('lightbox-close').addEventListener('click', closeLightbox);
+  $('lightbox-prev').addEventListener('click', () => stepLightbox(-1));
+  $('lightbox-next').addEventListener('click', () => stepLightbox(1));
+  $('lightbox').addEventListener('click', event => { if (event.target === $('lightbox')) closeLightbox(); });
+  document.addEventListener('keydown', event => {
+    if ($('lightbox').hidden) return;
+    if (event.key === 'Escape') closeLightbox();
+    if (event.key === 'ArrowLeft') stepLightbox(-1);
+    if (event.key === 'ArrowRight') stepLightbox(1);
+  });
+  initMap(); load(); loadGallery();
 })();
