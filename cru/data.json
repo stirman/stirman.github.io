@@ -1,24 +1,5 @@
 {
-  "due_soon": [
-    {
-      "course": "Life Lab",
-      "due": "Thu 12/3",
-      "name": "Unit 4-Sexual Health Packet",
-      "points": 40
-    },
-    {
-      "course": "Life Lab",
-      "due": "Thu 12/3",
-      "name": "Effects of Drugs/Alcohol on the Adolescent Brain",
-      "points": 10
-    },
-    {
-      "course": "Physics in the Universe 1",
-      "due": "Fri 12/4",
-      "name": "Quiz 5: Gravity, Fusion & Life Cycle of Stars",
-      "points": 5
-    }
-  ],
+  "due_soon": [],
   "grade_history": [
     {
       "course": "Algebra 1",
@@ -549,19 +530,44 @@
       "course": "Spanish 3",
       "date": "2026-12-03",
       "percent": 83.3
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-04",
+      "percent": 91.78
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-04",
+      "percent": 85.22
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-04",
+      "percent": 74.67
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-04",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-04",
+      "percent": 83.3
     }
   ],
   "grades": [
     {
       "course": "Algebra 1",
       "letter": "A-",
-      "percent": 91.72,
+      "percent": 91.78,
       "source": "Canvas"
     },
     {
       "course": "English 1",
-      "letter": "C+",
-      "percent": 79.74,
+      "letter": "B",
+      "percent": 85.22,
       "source": "Canvas"
     },
     {
@@ -583,18 +589,13 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-03",
-  "last_updated_display": "Thu Dec 3, 2026",
+  "last_updated": "2026-12-04",
+  "last_updated_display": "Fri Dec 4, 2026",
   "missing": [
     {
       "course": "Life Lab",
       "due": "8/31",
       "name": "Syllabus Signature"
-    },
-    {
-      "course": "English 1",
-      "due": "10/30",
-      "name": "Typed Second Draft of Memoir Summative"
     },
     {
       "course": "Physics in the Universe 1",
@@ -604,24 +605,24 @@
   ],
   "recently_graded": [
     {
-      "course": "Life Lab",
-      "name": "Unit 4-Sexual Health Test",
-      "score": "18/40"
+      "course": "English 1",
+      "name": "Boy/Personal Narrative - Summative Memoir",
+      "score": "40/50"
     },
     {
-      "course": "Algebra 1",
-      "name": "#38 Systems of Linear Inequalities",
-      "score": "5/5"
+      "course": "English 1",
+      "name": "Typed Second Draft of Memoir Summative",
+      "score": "2/5"
     },
     {
       "course": "Physics in the Universe 1",
-      "name": "Big Bang Quiz",
-      "score": "3.2/4"
+      "name": "Quiz 5: Gravity, Fusion & Life Cycle of Stars",
+      "score": "3.5/5"
     },
     {
       "course": "Life Lab",
-      "name": "Guy Winch Reading",
-      "score": "8.5/10"
+      "name": "Unit 4-Sexual Health Test",
+      "score": "18/40"
     }
   ],
   "school": "Tamalpais High School",
