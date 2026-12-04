@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T17:00:44Z",
-  "generatedAtHuman": "Dec 04, 2026 at 09:00 AM PST",
+  "generatedAt": "2026-12-04T20:00:50Z",
+  "generatedAtHuman": "Dec 04, 2026 at 12:00 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 91,
     "launchUsers": 87,
-    "active7": 3,
-    "active30": 10,
+    "active7": 4,
+    "active30": 11,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 20,
-    "insights30": 20,
-    "entries30": 39,
+    "insights30": 21,
+    "entries30": 40,
     "cardImages30": 14
   },
   "users": [
@@ -568,11 +568,11 @@
       "displayName": "Jane Russell",
       "email": "groovystarr@hotmail.co.uk",
       "createdAt": "2026-06-07T10:11:54Z",
-      "lastLoginAt": "2026-10-28T20:53:20Z",
-      "lastActiveAt": "2026-10-28T20:53:20Z",
+      "lastLoginAt": "2026-12-04T18:36:34Z",
+      "lastActiveAt": "2026-12-04T18:36:34Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 0,
+      "insights30": 1,
       "cardImages30": 0,
       "retained": true
     },
@@ -1377,7 +1377,7 @@
       {
         "date": "2026-12-04",
         "label": "Dec 4",
-        "count": 0
+        "count": 1
       }
     ],
     "dailyCardImages": [
