@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-05T17:00:38Z",
-  "generatedAtHuman": "Dec 05, 2026 at 09:00 AM PST",
+  "generatedAt": "2026-12-05T20:00:37Z",
+  "generatedAtHuman": "Dec 05, 2026 at 12:00 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 92,
     "launchUsers": 88,
-    "active7": 5,
+    "active7": 6,
     "active30": 11,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 20,
-    "insights30": 20,
-    "entries30": 39,
-    "cardImages30": 13
+    "insights30": 21,
+    "entries30": 40,
+    "cardImages30": 14
   },
   "users": [
     {
@@ -1088,12 +1088,12 @@
       "displayName": "stirman@gmail.com",
       "email": "stirman@gmail.com",
       "createdAt": "2026-01-02T20:39:01Z",
-      "lastLoginAt": "2026-11-23T19:02:22Z",
-      "lastActiveAt": "2026-11-23T19:02:22Z",
+      "lastLoginAt": "2026-12-05T19:55:17Z",
+      "lastActiveAt": "2026-12-05T19:55:17Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 2,
-      "cardImages30": 2,
+      "insights30": 3,
+      "cardImages30": 3,
       "retained": true
     },
     {
@@ -1390,7 +1390,7 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
-        "count": 0
+        "count": 1
       }
     ],
     "dailyCardImages": [
@@ -1542,7 +1542,7 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
-        "count": 0
+        "count": 1
       }
     ],
     "totalUsers": [
