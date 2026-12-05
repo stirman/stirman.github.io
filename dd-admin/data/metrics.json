@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T02:00:38Z",
-  "generatedAtHuman": "Dec 04, 2026 at 06:00 PM PST",
+  "generatedAt": "2026-12-05T05:01:01Z",
+  "generatedAtHuman": "Dec 04, 2026 at 09:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
-    "totalUsers": 91,
-    "launchUsers": 87,
-    "active7": 4,
-    "active30": 10,
+    "totalUsers": 92,
+    "launchUsers": 88,
+    "active7": 5,
+    "active30": 11,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
@@ -843,6 +843,19 @@
       "createdAt": "2026-05-07T21:04:36Z",
       "lastLoginAt": "2026-05-07T21:05:28Z",
       "lastActiveAt": "2026-05-07T21:05:28Z",
+      "isPaidSubscriber": false,
+      "grantedPremium": false,
+      "insights30": 0,
+      "cardImages30": 0,
+      "retained": false
+    },
+    {
+      "id": "O9OLhn1ETdTzgcjlwI5XNf4irjz2",
+      "displayName": "Maddison Rowlings",
+      "email": "mad34_91@mail.com",
+      "createdAt": "2026-12-05T04:46:33Z",
+      "lastLoginAt": "2026-12-05T04:46:33Z",
+      "lastActiveAt": "2026-12-05T04:46:33Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
       "insights30": 0,
@@ -2671,7 +2684,7 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
-        "count": 89
+        "count": 90
       }
     ],
     "dailyCosts": [
