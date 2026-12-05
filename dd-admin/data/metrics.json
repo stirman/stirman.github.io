@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-05T20:00:37Z",
-  "generatedAtHuman": "Dec 05, 2026 at 12:00 PM PST",
+  "generatedAt": "2026-12-05T23:00:42Z",
+  "generatedAtHuman": "Dec 05, 2026 at 03:00 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 92,
     "launchUsers": 88,
-    "active7": 6,
-    "active30": 11,
+    "active7": 7,
+    "active30": 12,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 20,
-    "insights30": 21,
-    "entries30": 40,
+    "insights30": 22,
+    "entries30": 45,
     "cardImages30": 14
   },
   "users": [
@@ -1062,11 +1062,11 @@
       "displayName": "Shanna Pouyamehr",
       "email": "shannamp2000@yahoo.com",
       "createdAt": "2026-07-22T13:59:44Z",
-      "lastLoginAt": "2026-10-29T00:30:26Z",
-      "lastActiveAt": "2026-10-29T00:30:26Z",
+      "lastLoginAt": "2026-12-05T21:49:12Z",
+      "lastActiveAt": "2026-12-05T21:49:12Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 0,
+      "insights30": 1,
       "cardImages30": 0,
       "retained": true
     },
@@ -1088,8 +1088,8 @@
       "displayName": "stirman@gmail.com",
       "email": "stirman@gmail.com",
       "createdAt": "2026-01-02T20:39:01Z",
-      "lastLoginAt": "2026-12-05T19:55:17Z",
-      "lastActiveAt": "2026-12-05T19:55:17Z",
+      "lastLoginAt": "2026-12-05T21:28:45Z",
+      "lastActiveAt": "2026-12-05T21:28:45Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
       "insights30": 3,
@@ -1225,7 +1225,7 @@
     },
     {
       "title": "Depth signal",
-      "body": "Users averaged about 1.9 inputs per generated insight in the last 30 days."
+      "body": "Users averaged about 2.0 inputs per generated insight in the last 30 days."
     },
     {
       "title": "Retention pulse",
@@ -1390,7 +1390,7 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
-        "count": 1
+        "count": 2
       }
     ],
     "dailyCardImages": [
