@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-05T23:00:42Z",
-  "generatedAtHuman": "Dec 05, 2026 at 03:00 PM PST",
+  "generatedAt": "2026-12-06T02:00:40Z",
+  "generatedAtHuman": "Dec 05, 2026 at 06:00 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 92,
     "launchUsers": 88,
-    "active7": 7,
+    "active7": 9,
     "active30": 12,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 20,
-    "insights30": 22,
-    "entries30": 45,
-    "cardImages30": 14
+    "insights30": 25,
+    "entries30": 51,
+    "cardImages30": 15
   },
   "users": [
     {
@@ -217,11 +217,11 @@
       "displayName": "Cassandra Stirman",
       "email": "cassiestirman@gmail.com",
       "createdAt": "2025-11-01T22:59:06Z",
-      "lastLoginAt": "2026-11-23T23:34:10Z",
-      "lastActiveAt": "2026-11-23T23:34:10Z",
+      "lastLoginAt": "2026-12-05T23:57:58Z",
+      "lastActiveAt": "2026-12-05T23:57:58Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
-      "insights30": 5,
+      "insights30": 6,
       "cardImages30": 5,
       "retained": true
     },
@@ -867,11 +867,11 @@
       "displayName": "Madeleine Monde",
       "email": "944jw7tj9k@privaterelay.appleid.com",
       "createdAt": "2026-12-04T00:56:34Z",
-      "lastLoginAt": "2026-12-04T01:23:53Z",
-      "lastActiveAt": "2026-12-04T01:23:53Z",
+      "lastLoginAt": "2026-12-05T23:44:35Z",
+      "lastActiveAt": "2026-12-05T23:44:35Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
-      "insights30": 1,
+      "insights30": 2,
       "cardImages30": 0,
       "retained": false
     },
@@ -945,12 +945,12 @@
       "displayName": "Miquelle Hardy",
       "email": "hs2c8wryfg@privaterelay.appleid.com",
       "createdAt": "2026-06-18T00:56:55Z",
-      "lastLoginAt": "2026-11-21T21:23:36Z",
-      "lastActiveAt": "2026-11-21T21:23:36Z",
+      "lastLoginAt": "2026-12-05T23:44:02Z",
+      "lastActiveAt": "2026-12-05T23:44:02Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 3,
-      "cardImages30": 0,
+      "insights30": 4,
+      "cardImages30": 1,
       "retained": true
     },
     {
@@ -1216,8 +1216,8 @@
   ],
   "patterns": [
     {
-      "title": "Nov 8 was the busiest insight day",
-      "body": "2 generated insights in the current 30-day window."
+      "title": "Dec 5 was the busiest insight day",
+      "body": "5 generated insights in the current 30-day window."
     },
     {
       "title": "Nov 8 led card generation",
@@ -1243,11 +1243,6 @@
   "series": {
     "dailyInsights": [
       {
-        "date": "2026-11-06",
-        "label": "Nov 6",
-        "count": 0
-      },
-      {
         "date": "2026-11-07",
         "label": "Nov 7",
         "count": 0
@@ -1390,16 +1385,16 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
-        "count": 2
+        "count": 5
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Dec 6",
+        "count": 0
       }
     ],
     "dailyCardImages": [
       {
-        "date": "2026-11-06",
-        "label": "Nov 6",
-        "count": 0
-      },
-      {
         "date": "2026-11-07",
         "label": "Nov 7",
         "count": 0
@@ -1542,7 +1537,12 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
-        "count": 1
+        "count": 2
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Dec 6",
+        "count": 0
       }
     ],
     "totalUsers": [
@@ -2685,17 +2685,14 @@
         "date": "2026-12-05",
         "label": "Dec 5",
         "count": 90
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Dec 6",
+        "count": 90
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-06",
-        "label": "Nov 6",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-07",
         "label": "Nov 7",
@@ -2923,6 +2920,14 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
+        "textDollars": 0.0019,
+        "imageDollars": 0.2947,
+        "otherDollars": 0.0027,
+        "totalDollars": 0.2993
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Dec 6",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -2932,42 +2937,50 @@
   },
   "costs": {
     "available": true,
-    "totalDollars": 0.7345,
-    "textDollars": 0.0,
-    "imageDollars": 0.7196,
-    "otherDollars": 0.0149,
+    "totalDollars": 1.0338,
+    "textDollars": 0.0019,
+    "imageDollars": 1.0143,
+    "otherDollars": 0.0177,
     "byLineItem": [
       {
         "name": "gpt-image-2.5-flare image, output",
-        "dollars": 0.3704
+        "dollars": 0.5351
       },
       {
         "name": "gpt-image-2.6-flare image, output",
         "dollars": 0.203
       },
       {
-        "name": "gpt-image-2.5-flare text, input",
-        "dollars": 0.0568
+        "name": "gpt-image-2.5-sunburst image, output",
+        "dollars": 0.1235
       },
       {
-        "name": "gpt-image-2.5-sunburst image, output",
-        "dollars": 0.0412
+        "name": "gpt-image-2.5-flare text, input",
+        "dollars": 0.0861
       },
       {
         "name": "gpt-image-2.6-flare text, input",
         "dollars": 0.0403
       },
       {
-        "name": "gpt-6-luna, cache writes",
-        "dollars": 0.0097
+        "name": "gpt-image-2.5-sunburst text, input",
+        "dollars": 0.0264
       },
       {
-        "name": "gpt-image-2.5-sunburst text, input",
-        "dollars": 0.0079
+        "name": "gpt-6-luna, cache writes",
+        "dollars": 0.0114
       },
       {
         "name": "gpt-6-luna, output",
-        "dollars": 0.0052
+        "dollars": 0.0062
+      },
+      {
+        "name": "gpt-4o-mini-2024-07-18, input",
+        "dollars": 0.0012
+      },
+      {
+        "name": "gpt-4o-mini-2024-07-18, output",
+        "dollars": 0.0008
       },
       {
         "name": "gpt-6-luna, cache writes - 12hr",
@@ -3016,17 +3029,13 @@
       {
         "name": "gpt-image-2.5-sunburst text, cached input",
         "dollars": 0.0
+      },
+      {
+        "name": "gpt-4o-mini-2024-07-18, cached input",
+        "dollars": 0.0
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-06",
-        "label": "Nov 6",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-07",
         "label": "Nov 7",
@@ -3254,6 +3263,14 @@
       {
         "date": "2026-12-05",
         "label": "Dec 5",
+        "textDollars": 0.0019,
+        "imageDollars": 0.2947,
+        "otherDollars": 0.0027,
+        "totalDollars": 0.2993
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Dec 6",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3263,6 +3280,6 @@
     "error": null,
     "subscriptionPrice": 7.99,
     "estimatedRevenue": 63.92,
-    "grossMargin": 63.19
+    "grossMargin": 62.89
   }
 }
