@@ -555,13 +555,38 @@
       "course": "Spanish 3",
       "date": "2026-12-04",
       "percent": 83.3
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-07",
+      "percent": 91.84
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-07",
+      "percent": 85.22
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-07",
+      "percent": 74.67
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-07",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-07",
+      "percent": 83.3
     }
   ],
   "grades": [
     {
       "course": "Algebra 1",
       "letter": "A-",
-      "percent": 91.78,
+      "percent": 91.84,
       "source": "Canvas"
     },
     {
@@ -589,8 +614,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-04",
-  "last_updated_display": "Fri Dec 4, 2026",
+  "last_updated": "2026-12-07",
+  "last_updated_display": "Dec 7, 2026",
   "missing": [
     {
       "course": "Life Lab",
