@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-06T23:00:38Z",
-  "generatedAtHuman": "Dec 06, 2026 at 03:00 PM PST",
+  "generatedAt": "2026-12-07T02:00:38Z",
+  "generatedAtHuman": "Dec 06, 2026 at 06:00 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 92,
     "launchUsers": 88,
-    "active7": 9,
+    "active7": 7,
     "active30": 12,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 20,
     "insights30": 26,
-    "entries30": 52,
+    "entries30": 53,
     "cardImages30": 15
   },
   "users": [
@@ -867,8 +867,8 @@
       "displayName": "Madeleine Monde",
       "email": "944jw7tj9k@privaterelay.appleid.com",
       "createdAt": "2026-12-04T00:56:34Z",
-      "lastLoginAt": "2026-12-06T09:22:46Z",
-      "lastActiveAt": "2026-12-06T09:22:46Z",
+      "lastLoginAt": "2026-12-06T23:45:09Z",
+      "lastActiveAt": "2026-12-06T23:45:09Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
       "insights30": 3,
@@ -1243,11 +1243,6 @@
   "series": {
     "dailyInsights": [
       {
-        "date": "2026-11-07",
-        "label": "Nov 7",
-        "count": 0
-      },
-      {
         "date": "2026-11-08",
         "label": "Nov 8",
         "count": 2
@@ -1391,14 +1386,14 @@
         "date": "2026-12-06",
         "label": "Dec 6",
         "count": 1
+      },
+      {
+        "date": "2026-12-07",
+        "label": "Dec 7",
+        "count": 0
       }
     ],
     "dailyCardImages": [
-      {
-        "date": "2026-11-07",
-        "label": "Nov 7",
-        "count": 0
-      },
       {
         "date": "2026-11-08",
         "label": "Nov 8",
@@ -1542,6 +1537,11 @@
       {
         "date": "2026-12-06",
         "label": "Dec 6",
+        "count": 0
+      },
+      {
+        "date": "2026-12-07",
+        "label": "Dec 7",
         "count": 0
       }
     ],
@@ -2690,17 +2690,14 @@
         "date": "2026-12-06",
         "label": "Dec 6",
         "count": 90
+      },
+      {
+        "date": "2026-12-07",
+        "label": "Dec 7",
+        "count": 90
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-07",
-        "label": "Nov 7",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-08",
         "label": "Nov 8",
@@ -2930,6 +2927,14 @@
         "label": "Dec 6",
         "textDollars": 0.0,
         "imageDollars": 0.0,
+        "otherDollars": 0.0007,
+        "totalDollars": 0.0007
+      },
+      {
+        "date": "2026-12-07",
+        "label": "Dec 7",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
         "otherDollars": 0.0,
         "totalDollars": 0.0
       }
@@ -2937,10 +2942,10 @@
   },
   "costs": {
     "available": true,
-    "totalDollars": 1.0338,
+    "totalDollars": 1.0346,
     "textDollars": 0.0019,
     "imageDollars": 1.0143,
-    "otherDollars": 0.0177,
+    "otherDollars": 0.0184,
     "byLineItem": [
       {
         "name": "gpt-image-2.5-flare image, output",
@@ -2968,11 +2973,11 @@
       },
       {
         "name": "gpt-6-luna, cache writes",
-        "dollars": 0.0114
+        "dollars": 0.012
       },
       {
         "name": "gpt-6-luna, output",
-        "dollars": 0.0062
+        "dollars": 0.0064
       },
       {
         "name": "gpt-4o-mini-2024-07-18, input",
@@ -3037,14 +3042,6 @@
     ],
     "daily": [
       {
-        "date": "2026-11-07",
-        "label": "Nov 7",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
-      {
         "date": "2026-11-08",
         "label": "Nov 8",
         "textDollars": 0.0,
@@ -3271,6 +3268,14 @@
       {
         "date": "2026-12-06",
         "label": "Dec 6",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0007,
+        "totalDollars": 0.0007
+      },
+      {
+        "date": "2026-12-07",
+        "label": "Dec 7",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
