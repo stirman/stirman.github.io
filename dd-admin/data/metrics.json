@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T05:00:45Z",
-  "generatedAtHuman": "Dec 06, 2026 at 09:00 PM PST",
+  "generatedAt": "2026-12-07T08:00:40Z",
+  "generatedAtHuman": "Dec 07, 2026 at 12:00 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -13,7 +13,7 @@
     "grantedPremium": 13,
     "retainedUsers": 20,
     "insights30": 26,
-    "entries30": 53,
+    "entries30": 54,
     "cardImages30": 15
   },
   "users": [
@@ -867,8 +867,8 @@
       "displayName": "Madeleine Monde",
       "email": "944jw7tj9k@privaterelay.appleid.com",
       "createdAt": "2026-12-04T00:56:34Z",
-      "lastLoginAt": "2026-12-06T23:45:09Z",
-      "lastActiveAt": "2026-12-06T23:45:09Z",
+      "lastLoginAt": "2026-12-07T06:11:38Z",
+      "lastActiveAt": "2026-12-07T06:11:38Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
       "insights30": 3,
@@ -1225,7 +1225,7 @@
     },
     {
       "title": "Depth signal",
-      "body": "Users averaged about 2.0 inputs per generated insight in the last 30 days."
+      "body": "Users averaged about 2.1 inputs per generated insight in the last 30 days."
     },
     {
       "title": "Retention pulse",
