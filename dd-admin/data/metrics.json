@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T20:00:48Z",
-  "generatedAtHuman": "Dec 07, 2026 at 12:00 PM PST",
+  "generatedAt": "2026-12-08T01:12:22Z",
+  "generatedAtHuman": "Dec 07, 2026 at 05:12 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -11,10 +11,10 @@
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
-    "retainedUsers": 20,
-    "insights30": 26,
-    "entries30": 54,
-    "cardImages30": 15
+    "retainedUsers": 21,
+    "insights30": 25,
+    "entries30": 50,
+    "cardImages30": 13
   },
   "users": [
     {
@@ -221,8 +221,8 @@
       "lastActiveAt": "2026-12-05T23:57:58Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
-      "insights30": 6,
-      "cardImages30": 5,
+      "insights30": 5,
+      "cardImages30": 4,
       "retained": true
     },
     {
@@ -867,13 +867,13 @@
       "displayName": "Madeleine Monde",
       "email": "944jw7tj9k@privaterelay.appleid.com",
       "createdAt": "2026-12-04T00:56:34Z",
-      "lastLoginAt": "2026-12-07T06:11:38Z",
-      "lastActiveAt": "2026-12-07T06:11:38Z",
+      "lastLoginAt": "2026-12-07T20:12:04Z",
+      "lastActiveAt": "2026-12-07T20:12:04Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
-      "insights30": 3,
+      "insights30": 4,
       "cardImages30": 0,
-      "retained": false
+      "retained": true
     },
     {
       "id": "wRkDBCvBfPbUWfXtVKKiXJ1ihSm1",
@@ -962,8 +962,8 @@
       "lastActiveAt": "2026-11-12T08:34:17Z",
       "isPaidSubscriber": true,
       "grantedPremium": false,
-      "insights30": 2,
-      "cardImages30": 1,
+      "insights30": 1,
+      "cardImages30": 0,
       "retained": true
     },
     {
@@ -1220,20 +1220,20 @@
       "body": "5 generated insights in the current 30-day window."
     },
     {
-      "title": "Nov 8 led card generation",
+      "title": "Nov 10 led card generation",
       "body": "2 card images generated that day."
     },
     {
       "title": "Depth signal",
-      "body": "Users averaged about 2.1 inputs per generated insight in the last 30 days."
+      "body": "Users averaged about 2.0 inputs per generated insight in the last 30 days."
     },
     {
       "title": "Retention pulse",
-      "body": "22% of users have returned across multiple weeks."
+      "body": "23% of users have returned across multiple weeks."
     },
     {
       "title": "Most engaged recently",
-      "body": "Cassandra Stirman, Erica Joub\u00e9rt, Miquelle Hardy generated the most insights in the last 30 days."
+      "body": "Cassandra Stirman, Erica Joub\u00e9rt, Madeleine Monde generated the most insights in the last 30 days."
     },
     {
       "title": "Win-back opportunity",
@@ -1242,11 +1242,6 @@
   ],
   "series": {
     "dailyInsights": [
-      {
-        "date": "2026-11-08",
-        "label": "Nov 8",
-        "count": 2
-      },
       {
         "date": "2026-11-09",
         "label": "Nov 9",
@@ -1390,15 +1385,15 @@
       {
         "date": "2026-12-07",
         "label": "Dec 7",
+        "count": 1
+      },
+      {
+        "date": "2026-12-08",
+        "label": "Dec 8",
         "count": 0
       }
     ],
     "dailyCardImages": [
-      {
-        "date": "2026-11-08",
-        "label": "Nov 8",
-        "count": 2
-      },
       {
         "date": "2026-11-09",
         "label": "Nov 9",
@@ -1542,6 +1537,11 @@
       {
         "date": "2026-12-07",
         "label": "Dec 7",
+        "count": 0
+      },
+      {
+        "date": "2026-12-08",
+        "label": "Dec 8",
         "count": 0
       }
     ],
@@ -2695,17 +2695,14 @@
         "date": "2026-12-07",
         "label": "Dec 7",
         "count": 90
+      },
+      {
+        "date": "2026-12-08",
+        "label": "Dec 8",
+        "count": 90
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-08",
-        "label": "Nov 8",
-        "textDollars": 0.0,
-        "imageDollars": 0.0477,
-        "otherDollars": 0.0025,
-        "totalDollars": 0.0502
-      },
       {
         "date": "2026-11-09",
         "label": "Nov 9",
@@ -2935,6 +2932,14 @@
         "label": "Dec 7",
         "textDollars": 0.0,
         "imageDollars": 0.0,
+        "otherDollars": 0.0008,
+        "totalDollars": 0.0008
+      },
+      {
+        "date": "2026-12-08",
+        "label": "Dec 8",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
         "otherDollars": 0.0,
         "totalDollars": 0.0
       }
@@ -2942,14 +2947,14 @@
   },
   "costs": {
     "available": true,
-    "totalDollars": 1.0346,
+    "totalDollars": 0.9852,
     "textDollars": 0.0019,
-    "imageDollars": 1.0143,
-    "otherDollars": 0.0184,
+    "imageDollars": 0.9666,
+    "otherDollars": 0.0167,
     "byLineItem": [
       {
         "name": "gpt-image-2.5-flare image, output",
-        "dollars": 0.5351
+        "dollars": 0.4939
       },
       {
         "name": "gpt-image-2.6-flare image, output",
@@ -2961,7 +2966,7 @@
       },
       {
         "name": "gpt-image-2.5-flare text, input",
-        "dollars": 0.0861
+        "dollars": 0.0796
       },
       {
         "name": "gpt-image-2.6-flare text, input",
@@ -2973,11 +2978,11 @@
       },
       {
         "name": "gpt-6-luna, cache writes",
-        "dollars": 0.012
+        "dollars": 0.0109
       },
       {
         "name": "gpt-6-luna, output",
-        "dollars": 0.0064
+        "dollars": 0.0057
       },
       {
         "name": "gpt-4o-mini-2024-07-18, input",
@@ -3000,18 +3005,6 @@
         "dollars": 0.0
       },
       {
-        "name": "gpt-image-2.5-flare image, cached input",
-        "dollars": 0.0
-      },
-      {
-        "name": "gpt-image-2.5-flare image, input",
-        "dollars": 0.0
-      },
-      {
-        "name": "gpt-image-2.5-flare text, cached input",
-        "dollars": 0.0
-      },
-      {
         "name": "gpt-image-2.6-flare image, cached input",
         "dollars": 0.0
       },
@@ -3021,6 +3014,18 @@
       },
       {
         "name": "gpt-image-2.6-flare text, cached input",
+        "dollars": 0.0
+      },
+      {
+        "name": "gpt-image-2.5-flare image, cached input",
+        "dollars": 0.0
+      },
+      {
+        "name": "gpt-image-2.5-flare image, input",
+        "dollars": 0.0
+      },
+      {
+        "name": "gpt-image-2.5-flare text, cached input",
         "dollars": 0.0
       },
       {
@@ -3041,14 +3046,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-08",
-        "label": "Nov 8",
-        "textDollars": 0.0,
-        "imageDollars": 0.0477,
-        "otherDollars": 0.0025,
-        "totalDollars": 0.0502
-      },
       {
         "date": "2026-11-09",
         "label": "Nov 9",
@@ -3278,6 +3275,14 @@
         "label": "Dec 7",
         "textDollars": 0.0,
         "imageDollars": 0.0,
+        "otherDollars": 0.0008,
+        "totalDollars": 0.0008
+      },
+      {
+        "date": "2026-12-08",
+        "label": "Dec 8",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
         "otherDollars": 0.0,
         "totalDollars": 0.0
       }
@@ -3285,6 +3290,6 @@
     "error": null,
     "subscriptionPrice": 7.99,
     "estimatedRevenue": 63.92,
-    "grossMargin": 62.89
+    "grossMargin": 62.93
   }
 }
