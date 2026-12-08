@@ -580,13 +580,38 @@
       "course": "Spanish 3",
       "date": "2026-12-07",
       "percent": 83.3
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-08",
+      "percent": 91.95
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-08",
+      "percent": 85.22
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-08",
+      "percent": 74.67
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-08",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-08",
+      "percent": 83.3
     }
   ],
   "grades": [
     {
       "course": "Algebra 1",
       "letter": "A-",
-      "percent": 91.84,
+      "percent": 91.95,
       "source": "Canvas"
     },
     {
@@ -614,8 +639,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-07",
-  "last_updated_display": "Dec 7, 2026",
+  "last_updated": "2026-12-08",
+  "last_updated_display": "Dec 8, 2026",
   "missing": [
     {
       "course": "Life Lab",
@@ -630,24 +655,29 @@
   ],
   "recently_graded": [
     {
-      "course": "English 1",
-      "name": "Boy/Personal Narrative - Summative Memoir",
-      "score": "40/50"
-    },
-    {
-      "course": "English 1",
-      "name": "Typed Second Draft of Memoir Summative",
-      "score": "2/5"
+      "course": "Algebra 1",
+      "name": "Linear Functions Game",
+      "score": "5/5"
     },
     {
       "course": "Physics in the Universe 1",
-      "name": "Quiz 5: Gravity, Fusion & Life Cycle of Stars",
+      "name": "Quiz #5: Electromagnetic Radiation and The Big Bang",
       "score": "3.5/5"
     },
     {
+      "course": "English 1",
+      "name": "Typed Second Draft",
+      "score": "2/5"
+    },
+    {
+      "course": "Algebra 1",
+      "name": "#38: Linear Functions Review",
+      "score": "5/5"
+    },
+    {
       "course": "Life Lab",
-      "name": "Unit 4-Sexual Health Test",
-      "score": "18/40"
+      "name": "Unit 3: Drugs and Alcohol Test",
+      "score": "13.5/17"
     }
   ],
   "school": "Tamalpais High School",
