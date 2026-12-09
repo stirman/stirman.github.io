@@ -1,5 +1,11 @@
 {
-  "due_soon": [],
+  "due_soon": [
+    {
+      "course": "English 1",
+      "due": "12/11",
+      "name": "Do Now #3"
+    }
+  ],
   "grade_history": [
     {
       "course": "Algebra 1",
@@ -605,6 +611,31 @@
       "course": "Spanish 3",
       "date": "2026-12-08",
       "percent": 83.3
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-09",
+      "percent": 91.95
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-09",
+      "percent": 85.22
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-09",
+      "percent": 74.67
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-09",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-09",
+      "percent": 83.3
     }
   ],
   "grades": [
@@ -639,8 +670,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-08",
-  "last_updated_display": "Dec 8, 2026",
+  "last_updated": "2026-12-09",
+  "last_updated_display": "Dec 9, 2026",
   "missing": [
     {
       "course": "Life Lab",
