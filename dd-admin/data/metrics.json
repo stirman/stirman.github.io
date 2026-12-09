@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T17:00:38Z",
-  "generatedAtHuman": "Dec 09, 2026 at 09:00 AM PST",
+  "generatedAt": "2026-12-09T20:00:39Z",
+  "generatedAtHuman": "Dec 09, 2026 at 12:00 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -12,8 +12,8 @@
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 21,
-    "insights30": 25,
-    "entries30": 48,
+    "insights30": 26,
+    "entries30": 49,
     "cardImages30": 13
   },
   "users": [
@@ -867,11 +867,11 @@
       "displayName": "Madeleine Monde",
       "email": "944jw7tj9k@privaterelay.appleid.com",
       "createdAt": "2026-12-04T00:56:34Z",
-      "lastLoginAt": "2026-12-09T06:11:38Z",
-      "lastActiveAt": "2026-12-09T06:11:38Z",
+      "lastLoginAt": "2026-12-09T18:11:53Z",
+      "lastActiveAt": "2026-12-09T18:11:53Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
-      "insights30": 5,
+      "insights30": 6,
       "cardImages30": 0,
       "retained": true
     },
@@ -1233,7 +1233,7 @@
     },
     {
       "title": "Most engaged recently",
-      "body": "Cassandra Stirman, Madeleine Monde, Erica Joub\u00e9rt generated the most insights in the last 30 days."
+      "body": "Madeleine Monde, Cassandra Stirman, Erica Joub\u00e9rt generated the most insights in the last 30 days."
     },
     {
       "title": "Win-back opportunity",
@@ -1390,7 +1390,7 @@
       {
         "date": "2026-12-09",
         "label": "Dec 9",
-        "count": 0
+        "count": 1
       }
     ],
     "dailyCardImages": [
