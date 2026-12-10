@@ -1,9 +1,9 @@
 {
   "due_soon": [
     {
-      "course": "English 1",
-      "due": "12/11",
-      "name": "Do Now #3"
+      "course": "Algebra 1",
+      "due": "12/16",
+      "name": "#42: FER #4"
     }
   ],
   "grade_history": [
@@ -636,6 +636,31 @@
       "course": "Spanish 3",
       "date": "2026-12-09",
       "percent": 83.3
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-10",
+      "percent": 91.95
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-10",
+      "percent": 85.39
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-10",
+      "percent": 74.67
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-10",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-10",
+      "percent": 83.3
     }
   ],
   "grades": [
@@ -648,7 +673,7 @@
     {
       "course": "English 1",
       "letter": "B",
-      "percent": 85.22,
+      "percent": 85.39,
       "source": "Canvas"
     },
     {
@@ -670,14 +695,9 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-09",
-  "last_updated_display": "Dec 9, 2026",
+  "last_updated": "2026-12-10",
+  "last_updated_display": "Dec 10, 2026",
   "missing": [
-    {
-      "course": "Life Lab",
-      "due": "8/31",
-      "name": "Syllabus Signature"
-    },
     {
       "course": "Physics in the Universe 1",
       "due": "11/4",
@@ -686,29 +706,29 @@
   ],
   "recently_graded": [
     {
+      "course": "English 1",
+      "name": "Do Now #3",
+      "score": "9/10"
+    },
+    {
       "course": "Algebra 1",
-      "name": "Linear Functions Game",
+      "name": "#41: FER #1",
+      "score": "5/5"
+    },
+    {
+      "course": "Algebra 1",
+      "name": "#41: FER #2",
+      "score": "5/5"
+    },
+    {
+      "course": "Algebra 1",
+      "name": "#41: FER #3",
       "score": "5/5"
     },
     {
       "course": "Physics in the Universe 1",
-      "name": "Quiz #5: Electromagnetic Radiation and The Big Bang",
-      "score": "3.5/5"
-    },
-    {
-      "course": "English 1",
-      "name": "Typed Second Draft",
-      "score": "2/5"
-    },
-    {
-      "course": "Algebra 1",
-      "name": "#38: Linear Functions Review",
-      "score": "5/5"
-    },
-    {
-      "course": "Life Lab",
-      "name": "Unit 3: Drugs and Alcohol Test",
-      "score": "13.5/17"
+      "name": "Unit 5 Test",
+      "score": "36/40"
     }
   ],
   "school": "Tamalpais High School",
