@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T14:00:43Z",
-  "generatedAtHuman": "Dec 11, 2026 at 06:00 AM PST",
+  "generatedAt": "2026-12-11T17:00:43Z",
+  "generatedAtHuman": "Dec 11, 2026 at 09:00 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 92,
     "launchUsers": 88,
-    "active7": 7,
+    "active7": 8,
     "active30": 10,
     "premium": 21,
     "paidSubscribers": 8,
@@ -14,7 +14,7 @@
     "retainedUsers": 21,
     "insights30": 26,
     "entries30": 52,
-    "cardImages30": 12
+    "cardImages30": 13
   },
   "users": [
     {
@@ -958,12 +958,12 @@
       "displayName": "Muriel Mayes",
       "email": "p9d5dvh8hn@privaterelay.appleid.com",
       "createdAt": "2026-11-08T16:37:49Z",
-      "lastLoginAt": "2026-11-12T08:34:17Z",
-      "lastActiveAt": "2026-11-12T08:34:17Z",
+      "lastLoginAt": "2026-12-11T15:30:35Z",
+      "lastActiveAt": "2026-12-11T15:30:35Z",
       "isPaidSubscriber": true,
       "grantedPremium": false,
       "insights30": 1,
-      "cardImages30": 0,
+      "cardImages30": 1,
       "retained": true
     },
     {
@@ -1220,7 +1220,7 @@
       "body": "5 generated insights in the current 30-day window."
     },
     {
-      "title": "Nov 17 led card generation",
+      "title": "Nov 12 led card generation",
       "body": "2 card images generated that day."
     },
     {
@@ -1237,7 +1237,7 @@
     },
     {
       "title": "Win-back opportunity",
-      "body": "18 premium/granted users have not been active in 14+ days."
+      "body": "17 premium/granted users have not been active in 14+ days."
     }
   ],
   "series": {
@@ -1397,7 +1397,7 @@
       {
         "date": "2026-11-12",
         "label": "Nov 12",
-        "count": 1
+        "count": 2
       },
       {
         "date": "2026-11-13",
