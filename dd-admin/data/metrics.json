@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T05:00:43Z",
-  "generatedAtHuman": "Dec 10, 2026 at 09:00 PM PST",
+  "generatedAt": "2026-12-11T08:00:44Z",
+  "generatedAtHuman": "Dec 11, 2026 at 12:00 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -13,7 +13,7 @@
     "grantedPremium": 13,
     "retainedUsers": 21,
     "insights30": 25,
-    "entries30": 50,
+    "entries30": 51,
     "cardImages30": 11
   },
   "users": [
@@ -217,8 +217,8 @@
       "displayName": "Cassandra Stirman",
       "email": "cassiestirman@gmail.com",
       "createdAt": "2025-11-01T22:59:06Z",
-      "lastLoginAt": "2026-12-11T01:55:18Z",
-      "lastActiveAt": "2026-12-11T01:55:18Z",
+      "lastLoginAt": "2026-12-11T06:00:24Z",
+      "lastActiveAt": "2026-12-11T06:00:24Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
       "insights30": 6,
