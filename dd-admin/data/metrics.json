@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T14:01:04Z",
-  "generatedAtHuman": "Dec 14, 2026 at 06:01 AM PST",
+  "generatedAt": "2026-12-14T17:01:15Z",
+  "generatedAtHuman": "Dec 14, 2026 at 09:01 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 92,
     "launchUsers": 88,
-    "active7": 5,
+    "active7": 6,
     "active30": 10,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 21,
-    "insights30": 25,
-    "entries30": 49,
+    "insights30": 26,
+    "entries30": 50,
     "cardImages30": 11
   },
   "users": [
@@ -568,11 +568,11 @@
       "displayName": "Jane Russell",
       "email": "groovystarr@hotmail.co.uk",
       "createdAt": "2026-06-07T10:11:54Z",
-      "lastLoginAt": "2026-12-04T18:36:34Z",
-      "lastActiveAt": "2026-12-04T18:36:34Z",
+      "lastLoginAt": "2026-12-14T14:43:53Z",
+      "lastActiveAt": "2026-12-14T14:43:53Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 1,
+      "insights30": 2,
       "cardImages30": 0,
       "retained": true
     },
@@ -1225,7 +1225,7 @@
     },
     {
       "title": "Depth signal",
-      "body": "Users averaged about 2.0 inputs per generated insight in the last 30 days."
+      "body": "Users averaged about 1.9 inputs per generated insight in the last 30 days."
     },
     {
       "title": "Retention pulse",
@@ -1390,7 +1390,7 @@
       {
         "date": "2026-12-14",
         "label": "Dec 14",
-        "count": 0
+        "count": 1
       }
     ],
     "dailyCardImages": [
