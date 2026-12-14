@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T20:01:12Z",
-  "generatedAtHuman": "Dec 13, 2026 at 12:01 PM PST",
+  "generatedAt": "2026-12-14T02:01:14Z",
+  "generatedAtHuman": "Dec 13, 2026 at 06:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -1243,11 +1243,6 @@
   "series": {
     "dailyInsights": [
       {
-        "date": "2026-11-14",
-        "label": "Nov 14",
-        "count": 0
-      },
-      {
         "date": "2026-11-15",
         "label": "Nov 15",
         "count": 0
@@ -1391,14 +1386,14 @@
         "date": "2026-12-13",
         "label": "Dec 13",
         "count": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "Dec 14",
+        "count": 0
       }
     ],
     "dailyCardImages": [
-      {
-        "date": "2026-11-14",
-        "label": "Nov 14",
-        "count": 0
-      },
       {
         "date": "2026-11-15",
         "label": "Nov 15",
@@ -1542,6 +1537,11 @@
       {
         "date": "2026-12-13",
         "label": "Dec 13",
+        "count": 0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "Dec 14",
         "count": 0
       }
     ],
@@ -2725,17 +2725,14 @@
         "date": "2026-12-13",
         "label": "Dec 13",
         "count": 90
+      },
+      {
+        "date": "2026-12-14",
+        "label": "Dec 14",
+        "count": 90
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-14",
-        "label": "Nov 14",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-15",
         "label": "Nov 15",
@@ -2963,6 +2960,14 @@
       {
         "date": "2026-12-13",
         "label": "Dec 13",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "Dec 14",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3072,14 +3077,6 @@
     ],
     "daily": [
       {
-        "date": "2026-11-14",
-        "label": "Nov 14",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
-      {
         "date": "2026-11-15",
         "label": "Nov 15",
         "textDollars": 0.0,
@@ -3306,6 +3303,14 @@
       {
         "date": "2026-12-13",
         "label": "Dec 13",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0
+      },
+      {
+        "date": "2026-12-14",
+        "label": "Dec 14",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
