@@ -691,6 +691,31 @@
       "course": "Spanish 3",
       "date": "2026-12-11",
       "percent": 83.3
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-13",
+      "percent": 91.95
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-13",
+      "percent": 85.39
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-13",
+      "percent": 79.23
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-13",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-13",
+      "percent": 83.3
     }
   ],
   "grades": [
@@ -708,8 +733,8 @@
     },
     {
       "course": "Life Lab",
-      "letter": "C",
-      "percent": 74.67,
+      "letter": "C+",
+      "percent": 79.23,
       "source": "Canvas"
     },
     {
@@ -725,8 +750,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-11",
-  "last_updated_display": "Dec 11, 2026",
+  "last_updated": "2026-12-13",
+  "last_updated_display": "Dec 13, 2026",
   "missing": [
     {
       "course": "Physics in the Universe 1",
@@ -735,6 +760,16 @@
     }
   ],
   "recently_graded": [
+    {
+      "course": "Life Lab",
+      "name": "Unit 4-Sexuality Test: Curved Grades",
+      "score": "18.5/37"
+    },
+    {
+      "course": "Life Lab",
+      "name": "Unit 4-Sexual Health Test (excused)",
+      "score": "EX/40"
+    },
     {
       "course": "English 1",
       "name": "Do Now #3 - Friday 12/11",
@@ -746,19 +781,9 @@
       "score": "10/10"
     },
     {
-      "course": "Life Lab",
-      "name": "Unit 4 - Reflection",
-      "score": "10/10"
-    },
-    {
       "course": "Algebra 1",
       "name": "#41: FER #3",
       "score": "5/5"
-    },
-    {
-      "course": "Physics in the Universe 1",
-      "name": "Quiz 5: Gravity, Fusion & Life Cycle of Stars",
-      "score": "3.5/5"
     }
   ],
   "school": "Tamalpais High School",
