@@ -11,6 +11,11 @@
       "name": "#43: FER #5"
     },
     {
+      "course": "Life Lab",
+      "due": "12/17",
+      "name": "Unit 5 - Harm Reduction Canva/Pictograph Turn-in"
+    },
+    {
       "course": "Physics in the Universe 1",
       "due": "12/18",
       "name": "Fall Semester Final"
@@ -746,6 +751,31 @@
       "course": "Spanish 3",
       "date": "2026-12-14",
       "percent": 84.5
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-15",
+      "percent": 91.95
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-15",
+      "percent": 85.39
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-15",
+      "percent": 81.8
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-15",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-15",
+      "percent": 84.5
     }
   ],
   "grades": [
@@ -780,8 +810,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-14",
-  "last_updated_display": "Dec 14, 2026",
+  "last_updated": "2026-12-15",
+  "last_updated_display": "Dec 15, 2026",
   "missing": [
     {
       "course": "Physics in the Universe 1",
