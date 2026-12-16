@@ -18,6 +18,11 @@
     {
       "course": "Physics in the Universe 1",
       "due": "12/18",
+      "name": "S1 Final Written Question"
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "due": "12/18",
       "name": "Fall Semester Final"
     }
   ],
@@ -776,13 +781,38 @@
       "course": "Spanish 3",
       "date": "2026-12-15",
       "percent": 84.5
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-16",
+      "percent": 86.48
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-16",
+      "percent": 85.39
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-16",
+      "percent": 81.8
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-16",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-16",
+      "percent": 84.5
     }
   ],
   "grades": [
     {
       "course": "Algebra 1",
-      "letter": "A-",
-      "percent": 91.95,
+      "letter": "B",
+      "percent": 86.48,
       "source": "Canvas"
     },
     {
@@ -810,8 +840,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-15",
-  "last_updated_display": "Dec 15, 2026",
+  "last_updated": "2026-12-16",
+  "last_updated_display": "Dec 16, 2026",
   "missing": [
     {
       "course": "Physics in the Universe 1",
@@ -821,9 +851,14 @@
   ],
   "recently_graded": [
     {
-      "course": "Life Lab",
-      "name": "Syllabus Signature",
-      "score": "10/10"
+      "course": "Algebra 1",
+      "name": "#42: FER #4",
+      "score": "0/5"
+    },
+    {
+      "course": "Algebra 1",
+      "name": "#43: FER #5",
+      "score": "0/5"
     },
     {
       "course": "Algebra 1",
@@ -839,11 +874,6 @@
       "course": "Algebra 1",
       "name": "#41: FER #3",
       "score": "5/5"
-    },
-    {
-      "course": "English 1",
-      "name": "Do Now #3",
-      "score": "9/10"
     }
   ],
   "school": "Tamalpais High School",
