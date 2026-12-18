@@ -1,24 +1,14 @@
 {
   "due_soon": [
     {
-      "course": "Algebra 1",
-      "due": "12/16",
-      "name": "#42: FER #4"
-    },
-    {
-      "course": "Algebra 1",
-      "due": "12/16",
-      "name": "#43: FER #5"
-    },
-    {
-      "course": "Life Lab",
-      "due": "12/17",
-      "name": "Unit 5 - Harm Reduction Canva/Pictograph Turn-in"
-    },
-    {
       "course": "Physics in the Universe 1",
       "due": "12/18",
       "name": "S1 Final Written Question"
+    },
+    {
+      "course": "English 1",
+      "due": "12/18",
+      "name": "Elements of Suspense and Ghost Story Quiz (\"Final\" Part I)"
     },
     {
       "course": "Physics in the Universe 1",
@@ -806,6 +796,31 @@
       "course": "Spanish 3",
       "date": "2026-12-16",
       "percent": 84.5
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-17",
+      "percent": 86.48
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-17",
+      "percent": 85.39
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-17",
+      "percent": 81.8
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-17",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-17",
+      "percent": 84.5
     }
   ],
   "grades": [
@@ -840,16 +855,26 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-16",
-  "last_updated_display": "Dec 16, 2026",
+  "last_updated": "2026-12-17",
+  "last_updated_display": "Dec 17, 2026",
   "missing": [
     {
       "course": "Physics in the Universe 1",
       "due": "11/4",
       "name": "Notes: Wave Sources in Motion - Doppler + Redshift"
+    },
+    {
+      "course": "Life Lab",
+      "due": "12/17",
+      "name": "Unit 5 - Harm Reduction Canva/Pictograph Turn-in"
     }
   ],
   "recently_graded": [
+    {
+      "course": "Life Lab",
+      "name": "Unit 5 - Vocabulary Quiz",
+      "score": "20/20"
+    },
     {
       "course": "Algebra 1",
       "name": "#42: FER #4",
