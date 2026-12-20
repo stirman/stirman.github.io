@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:38:48.667030+00:00",
+  "updatedAt": "2026-12-20T14:39:22.707599+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -3050,7 +3050,7 @@
       "id": "TBBFVPE",
       "name": "Audrey’s Heart",
       "color": "#d4a017",
-      "status": "In Ruhe im Industriegebiet",
+      "status": "In the hands of Hoppels.",
       "distanceMiles": 13786.7,
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBBFVPE",
       "logs": [
@@ -3186,6 +3186,29 @@
           "lon": 9.041169,
           "precision": "Approximate city / region center, not cache coordinates",
           "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Baden-W%C3%BCrttemberg%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL28AXQG7",
+          "date": "2026-12-20",
+          "type": "Retrieve It from a Cache",
+          "text": "Weiter geht's 😀",
+          "event": "Hoppels retrieved it from Ruhe im Industriegebiet",
+          "cacheName": "Ruhe im Industriegebiet",
+          "cacheUrl": "https://www.geocaching.com/geocache/GC8WG0E",
+          "location": "Baden-Württemberg, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28AXQG7",
+          "lat": 48.53775,
+          "lon": 9.041169,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Baden-W%C3%BCrttemberg%2C+Germany&format=json&limit=1",
+          "translation": {
+            "language": "en",
+            "sourceLanguage": "de",
+            "sourceText": "Weiter geht's 😀",
+            "text": "On we go 😀",
+            "provider": "OpenAI Codex",
+            "machineGenerated": true
+          }
         }
       ],
       "familyMiles": 0
