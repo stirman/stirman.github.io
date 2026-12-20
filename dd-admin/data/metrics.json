@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T23:01:10Z",
-  "generatedAtHuman": "Dec 19, 2026 at 03:01 PM PST",
+  "generatedAt": "2026-12-20T02:01:08Z",
+  "generatedAtHuman": "Dec 19, 2026 at 06:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -12,9 +12,9 @@
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 21,
-    "insights30": 24,
+    "insights30": 22,
     "entries30": 47,
-    "cardImages30": 8
+    "cardImages30": 7
   },
   "users": [
     {
@@ -403,8 +403,8 @@
       "lastActiveAt": "2026-12-11T08:15:39Z",
       "isPaidSubscriber": false,
       "grantedPremium": true,
-      "insights30": 3,
-      "cardImages30": 2,
+      "insights30": 2,
+      "cardImages30": 1,
       "retained": true
     },
     {
@@ -949,7 +949,7 @@
       "lastActiveAt": "2026-12-15T21:12:40Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 4,
+      "insights30": 3,
       "cardImages30": 1,
       "retained": true
     },
@@ -1225,7 +1225,7 @@
     },
     {
       "title": "Depth signal",
-      "body": "Users averaged about 2.0 inputs per generated insight in the last 30 days."
+      "body": "Users averaged about 2.1 inputs per generated insight in the last 30 days."
     },
     {
       "title": "Retention pulse",
@@ -1242,11 +1242,6 @@
   ],
   "series": {
     "dailyInsights": [
-      {
-        "date": "2026-11-20",
-        "label": "Nov 20",
-        "count": 2
-      },
       {
         "date": "2026-11-21",
         "label": "Nov 21",
@@ -1391,14 +1386,14 @@
         "date": "2026-12-19",
         "label": "Dec 19",
         "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Dec 20",
+        "count": 0
       }
     ],
     "dailyCardImages": [
-      {
-        "date": "2026-11-20",
-        "label": "Nov 20",
-        "count": 1
-      },
       {
         "date": "2026-11-21",
         "label": "Nov 21",
@@ -1542,6 +1537,11 @@
       {
         "date": "2026-12-19",
         "label": "Dec 19",
+        "count": 0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Dec 20",
         "count": 0
       }
     ],
@@ -2755,17 +2755,14 @@
         "date": "2026-12-19",
         "label": "Dec 19",
         "count": 90
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Dec 20",
+        "count": 90
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-20",
-        "label": "Nov 20",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-21",
         "label": "Nov 21",
@@ -2993,6 +2990,14 @@
       {
         "date": "2026-12-19",
         "label": "Dec 19",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Dec 20",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3082,14 +3087,6 @@
     ],
     "daily": [
       {
-        "date": "2026-11-20",
-        "label": "Nov 20",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
-      {
         "date": "2026-11-21",
         "label": "Nov 21",
         "textDollars": 0.0,
@@ -3316,6 +3313,14 @@
       {
         "date": "2026-12-19",
         "label": "Dec 19",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0
+      },
+      {
+        "date": "2026-12-20",
+        "label": "Dec 20",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
