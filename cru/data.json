@@ -1,21 +1,5 @@
 {
-  "due_soon": [
-    {
-      "course": "Physics in the Universe 1",
-      "due": "12/18",
-      "name": "S1 Final Written Question"
-    },
-    {
-      "course": "English 1",
-      "due": "12/18",
-      "name": "Elements of Suspense and Ghost Story Quiz (\"Final\" Part I)"
-    },
-    {
-      "course": "Physics in the Universe 1",
-      "due": "12/18",
-      "name": "Fall Semester Final"
-    }
-  ],
+  "due_soon": [],
   "grade_history": [
     {
       "course": "Algebra 1",
@@ -846,6 +830,31 @@
       "course": "Spanish 3",
       "date": "2026-12-18",
       "percent": 84.7
+    },
+    {
+      "course": "Algebra 1",
+      "date": "2026-12-21",
+      "percent": 86.48
+    },
+    {
+      "course": "English 1",
+      "date": "2026-12-21",
+      "percent": 85.39
+    },
+    {
+      "course": "Life Lab",
+      "date": "2026-12-21",
+      "percent": 81.8
+    },
+    {
+      "course": "Physics in the Universe 1",
+      "date": "2026-12-21",
+      "percent": 77.98
+    },
+    {
+      "course": "Spanish 3",
+      "date": "2026-12-21",
+      "percent": 84.7
     }
   ],
   "grades": [
@@ -880,8 +889,8 @@
       "source": "ParentVUE"
     }
   ],
-  "last_updated": "2026-12-18",
-  "last_updated_display": "Dec 18, 2026",
+  "last_updated": "2026-12-21",
+  "last_updated_display": "Dec 21, 2026",
   "missing": [
     {
       "course": "Physics in the Universe 1",
@@ -892,6 +901,11 @@
       "course": "Life Lab",
       "due": "12/17",
       "name": "Unit 5 - Harm Reduction Canva/Pictograph Turn-in"
+    },
+    {
+      "course": "English 1",
+      "due": "12/18",
+      "name": "Elements of Suspense and Ghost Story Quiz (\"Final\" Part I)"
     }
   ],
   "recently_graded": [
