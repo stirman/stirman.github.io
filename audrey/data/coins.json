@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:39:20.650057+00:00",
+  "updatedAt": "2026-12-21T19:38:54.672566+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -2413,7 +2413,7 @@
       "id": "TBB8FXD",
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBB8FXD",
       "status": "In the hands of SPS_BG.",
-      "distanceMiles": 1865.4,
+      "distanceMiles": 1886.3,
       "logs": [
         {
           "id": "TL27G0G4K",
@@ -2938,6 +2938,36 @@
           "cacheUrl": "https://www.geocaching.com/geocache/GCBZ4NE",
           "location": "Sachsen, Germany",
           "sourceUrl": "https://www.geocaching.com/live/log/TL28B1421",
+          "lat": 50.9295798,
+          "lon": 13.4585052,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Sachsen%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL28B7MRN",
+          "date": "2026-12-21",
+          "type": "Visited",
+          "text": "",
+          "event": "SPS_BG took it to Midwinter im Vogtland oder auf dem Altkönig.. v2.0",
+          "cacheName": "Midwinter im Vogtland oder auf dem Altkönig.. v2.0",
+          "cacheUrl": "https://www.geocaching.com/geocache/GCC14VN",
+          "location": "Sachsen, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28B7MRN",
+          "lat": 50.9295798,
+          "lon": 13.4585052,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Sachsen%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL28B7NGJ",
+          "date": "2026-12-21",
+          "type": "Visited",
+          "text": "",
+          "event": "SPS_BG took it to 🎅Wintersonnenwenderammelhüttehelmpflichttreffen🎅",
+          "cacheName": "🎅Wintersonnenwenderammelhüttehelmpflichttreffen🎅",
+          "cacheUrl": "https://www.geocaching.com/geocache/GCC0T5D",
+          "location": "Sachsen, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28B7NGJ",
           "lat": 50.9295798,
           "lon": 13.4585052,
           "precision": "Approximate city / region center, not cache coordinates",
