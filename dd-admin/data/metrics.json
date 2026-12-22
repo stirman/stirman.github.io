@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T20:01:12Z",
-  "generatedAtHuman": "Dec 22, 2026 at 12:01 PM PST",
+  "generatedAt": "2026-12-22T23:01:09Z",
+  "generatedAtHuman": "Dec 22, 2026 at 03:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
-    "totalUsers": 92,
-    "launchUsers": 88,
-    "active7": 2,
-    "active30": 10,
+    "totalUsers": 93,
+    "launchUsers": 89,
+    "active7": 3,
+    "active30": 11,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 21,
-    "insights30": 22,
-    "entries30": 44,
-    "cardImages30": 7
+    "insights30": 23,
+    "entries30": 46,
+    "cardImages30": 8
   },
   "users": [
     {
@@ -379,6 +379,19 @@
       "grantedPremium": false,
       "insights30": 0,
       "cardImages30": 0,
+      "retained": false
+    },
+    {
+      "id": "z9HVtKwWgPVTHK4ofuC6SLKBfV02",
+      "displayName": "Elery Capri",
+      "email": "zhps74nv65@privaterelay.appleid.com",
+      "createdAt": "2026-12-22T21:04:30Z",
+      "lastLoginAt": "2026-12-22T21:45:08Z",
+      "lastActiveAt": "2026-12-22T21:45:08Z",
+      "isPaidSubscriber": false,
+      "grantedPremium": false,
+      "insights30": 1,
+      "cardImages30": 1,
       "retained": false
     },
     {
@@ -1390,7 +1403,7 @@
       {
         "date": "2026-12-22",
         "label": "Dec 22",
-        "count": 0
+        "count": 1
       }
     ],
     "dailyCardImages": [
@@ -1542,7 +1555,7 @@
       {
         "date": "2026-12-22",
         "label": "Dec 22",
-        "count": 0
+        "count": 1
       }
     ],
     "totalUsers": [
@@ -2769,7 +2782,7 @@
       {
         "date": "2026-12-22",
         "label": "Dec 22",
-        "count": 90
+        "count": 91
       }
     ],
     "dailyCosts": [
