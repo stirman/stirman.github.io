@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:01:12Z",
-  "generatedAtHuman": "Dec 23, 2026 at 09:01 AM PST",
+  "generatedAt": "2026-12-23T20:01:10Z",
+  "generatedAtHuman": "Dec 23, 2026 at 12:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -12,9 +12,9 @@
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 21,
-    "insights30": 22,
-    "entries30": 42,
-    "cardImages30": 6
+    "insights30": 24,
+    "entries30": 44,
+    "cardImages30": 8
   },
   "users": [
     {
@@ -386,12 +386,12 @@
       "displayName": "Elery Capri",
       "email": "zhps74nv65@privaterelay.appleid.com",
       "createdAt": "2026-12-22T21:04:30Z",
-      "lastLoginAt": "2026-12-22T21:45:08Z",
-      "lastActiveAt": "2026-12-22T21:45:08Z",
+      "lastLoginAt": "2026-12-23T19:35:37Z",
+      "lastActiveAt": "2026-12-23T19:35:37Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 1,
-      "cardImages30": 1,
+      "insights30": 2,
+      "cardImages30": 2,
       "retained": false
     },
     {
@@ -958,12 +958,12 @@
       "displayName": "Miquelle Hardy",
       "email": "hs2c8wryfg@privaterelay.appleid.com",
       "createdAt": "2026-06-18T00:56:55Z",
-      "lastLoginAt": "2026-12-21T05:55:45Z",
-      "lastActiveAt": "2026-12-21T05:55:45Z",
+      "lastLoginAt": "2026-12-23T18:46:58Z",
+      "lastActiveAt": "2026-12-23T18:46:58Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 3,
-      "cardImages30": 1,
+      "insights30": 4,
+      "cardImages30": 2,
       "retained": true
     },
     {
@@ -1238,7 +1238,7 @@
     },
     {
       "title": "Depth signal",
-      "body": "Users averaged about 1.9 inputs per generated insight in the last 30 days."
+      "body": "Users averaged about 1.8 inputs per generated insight in the last 30 days."
     },
     {
       "title": "Retention pulse",
@@ -1250,7 +1250,7 @@
     },
     {
       "title": "Win-back opportunity",
-      "body": "17 premium/granted users have not been active in 14+ days."
+      "body": "18 premium/granted users have not been active in 14+ days."
     }
   ],
   "series": {
@@ -1403,7 +1403,7 @@
       {
         "date": "2026-12-23",
         "label": "Dec 23",
-        "count": 0
+        "count": 2
       }
     ],
     "dailyCardImages": [
@@ -1555,7 +1555,7 @@
       {
         "date": "2026-12-23",
         "label": "Dec 23",
-        "count": 0
+        "count": 2
       }
     ],
     "totalUsers": [
