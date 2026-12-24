@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T05:01:08Z",
-  "generatedAtHuman": "Dec 23, 2026 at 09:01 PM PST",
+  "generatedAt": "2026-12-24T08:01:10Z",
+  "generatedAtHuman": "Dec 24, 2026 at 12:01 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -13,7 +13,7 @@
     "grantedPremium": 13,
     "retainedUsers": 21,
     "insights30": 24,
-    "entries30": 46,
+    "entries30": 47,
     "cardImages30": 8
   },
   "users": [
@@ -386,8 +386,8 @@
       "displayName": "Elery Capri",
       "email": "zhps74nv65@privaterelay.appleid.com",
       "createdAt": "2026-12-22T21:04:30Z",
-      "lastLoginAt": "2026-12-24T03:30:04Z",
-      "lastActiveAt": "2026-12-24T03:30:04Z",
+      "lastLoginAt": "2026-12-24T06:48:38Z",
+      "lastActiveAt": "2026-12-24T06:48:38Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
       "insights30": 2,
@@ -1238,7 +1238,7 @@
     },
     {
       "title": "Depth signal",
-      "body": "Users averaged about 1.9 inputs per generated insight in the last 30 days."
+      "body": "Users averaged about 2.0 inputs per generated insight in the last 30 days."
     },
     {
       "title": "Retention pulse",
