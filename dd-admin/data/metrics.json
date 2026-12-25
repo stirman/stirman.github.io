@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T23:01:09Z",
-  "generatedAtHuman": "Dec 24, 2026 at 03:01 PM PST",
+  "generatedAt": "2026-12-25T02:01:10Z",
+  "generatedAtHuman": "Dec 24, 2026 at 06:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -1256,11 +1256,6 @@
   "series": {
     "dailyInsights": [
       {
-        "date": "2026-11-25",
-        "label": "Nov 25",
-        "count": 0
-      },
-      {
         "date": "2026-11-26",
         "label": "Nov 26",
         "count": 0
@@ -1404,14 +1399,14 @@
         "date": "2026-12-24",
         "label": "Dec 24",
         "count": 1
+      },
+      {
+        "date": "2026-12-25",
+        "label": "Dec 25",
+        "count": 0
       }
     ],
     "dailyCardImages": [
-      {
-        "date": "2026-11-25",
-        "label": "Nov 25",
-        "count": 0
-      },
       {
         "date": "2026-11-26",
         "label": "Nov 26",
@@ -1556,6 +1551,11 @@
         "date": "2026-12-24",
         "label": "Dec 24",
         "count": 1
+      },
+      {
+        "date": "2026-12-25",
+        "label": "Dec 25",
+        "count": 0
       }
     ],
     "totalUsers": [
@@ -2793,17 +2793,14 @@
         "date": "2026-12-24",
         "label": "Dec 24",
         "count": 91
+      },
+      {
+        "date": "2026-12-25",
+        "label": "Dec 25",
+        "count": 91
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-25",
-        "label": "Nov 25",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-26",
         "label": "Nov 26",
@@ -3031,6 +3028,14 @@
       {
         "date": "2026-12-24",
         "label": "Dec 24",
+        "textDollars": 0.0022,
+        "imageDollars": 0.0497,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0519
+      },
+      {
+        "date": "2026-12-25",
+        "label": "Dec 25",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3040,18 +3045,18 @@
   },
   "costs": {
     "available": true,
-    "totalDollars": 0.7108,
-    "textDollars": 0.0099,
-    "imageDollars": 0.692,
+    "totalDollars": 0.7627,
+    "textDollars": 0.0121,
+    "imageDollars": 0.7417,
     "otherDollars": 0.0089,
     "byLineItem": [
       {
         "name": "gpt-image-2.5-flare image, output",
-        "dollars": 0.4939
+        "dollars": 0.5351
       },
       {
         "name": "gpt-image-2.5-flare text, input",
-        "dollars": 0.0972
+        "dollars": 0.1058
       },
       {
         "name": "gpt-image-2.5-sunburst image, output",
@@ -3063,7 +3068,7 @@
       },
       {
         "name": "gpt-4o-mini-2024-07-18, input",
-        "dollars": 0.0059
+        "dollars": 0.0071
       },
       {
         "name": "gpt-6-luna, cache writes",
@@ -3071,7 +3076,7 @@
       },
       {
         "name": "gpt-4o-mini-2024-07-18, output",
-        "dollars": 0.004
+        "dollars": 0.005
       },
       {
         "name": "gpt-6-luna, output",
@@ -3120,14 +3125,6 @@
     ],
     "daily": [
       {
-        "date": "2026-11-25",
-        "label": "Nov 25",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
-      {
         "date": "2026-11-26",
         "label": "Nov 26",
         "textDollars": 0.0,
@@ -3354,6 +3351,14 @@
       {
         "date": "2026-12-24",
         "label": "Dec 24",
+        "textDollars": 0.0022,
+        "imageDollars": 0.0497,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0519
+      },
+      {
+        "date": "2026-12-25",
+        "label": "Dec 25",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3363,6 +3368,6 @@
     "error": null,
     "subscriptionPrice": 7.99,
     "estimatedRevenue": 63.92,
-    "grossMargin": 63.21
+    "grossMargin": 63.16
   }
 }
