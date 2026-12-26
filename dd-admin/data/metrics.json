@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T17:01:11Z",
-  "generatedAtHuman": "Dec 26, 2026 at 09:01 AM PST",
+  "generatedAt": "2026-12-26T20:01:11Z",
+  "generatedAtHuman": "Dec 26, 2026 at 12:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -12,8 +12,8 @@
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 22,
-    "insights30": 27,
-    "entries30": 50,
+    "insights30": 28,
+    "entries30": 52,
     "cardImages30": 11
   },
   "users": [
@@ -386,11 +386,11 @@
       "displayName": "Elery Capri",
       "email": "zhps74nv65@privaterelay.appleid.com",
       "createdAt": "2026-12-22T21:04:30Z",
-      "lastLoginAt": "2026-12-26T00:37:05Z",
-      "lastActiveAt": "2026-12-26T00:37:05Z",
+      "lastLoginAt": "2026-12-26T18:27:28Z",
+      "lastActiveAt": "2026-12-26T18:27:28Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 4,
+      "insights30": 5,
       "cardImages30": 4,
       "retained": false
     },
@@ -1246,7 +1246,7 @@
     },
     {
       "title": "Most engaged recently",
-      "body": "Madeleine Monde, Cassandra Stirman, Elery Capri generated the most insights in the last 30 days."
+      "body": "Madeleine Monde, Elery Capri, Cassandra Stirman generated the most insights in the last 30 days."
     },
     {
       "title": "Win-back opportunity",
@@ -1403,7 +1403,7 @@
       {
         "date": "2026-12-26",
         "label": "Dec 26",
-        "count": 1
+        "count": 2
       }
     ],
     "dailyCardImages": [
