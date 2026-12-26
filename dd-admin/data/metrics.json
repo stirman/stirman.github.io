@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T08:01:09Z",
-  "generatedAtHuman": "Dec 26, 2026 at 12:01 AM PST",
+  "generatedAt": "2026-12-26T11:01:09Z",
+  "generatedAtHuman": "Dec 26, 2026 at 03:01 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -11,10 +11,10 @@
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
-    "retainedUsers": 21,
-    "insights30": 26,
+    "retainedUsers": 22,
+    "insights30": 27,
     "entries30": 50,
-    "cardImages30": 10
+    "cardImages30": 11
   },
   "users": [
     {
@@ -208,9 +208,9 @@
       "lastActiveAt": "2026-09-16T01:32:20Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 0,
-      "cardImages30": 0,
-      "retained": false
+      "insights30": 1,
+      "cardImages30": 1,
+      "retained": true
     },
     {
       "id": "9975i8o9qob6EdhhRafarig8ueD3",
@@ -1242,7 +1242,7 @@
     },
     {
       "title": "Retention pulse",
-      "body": "23% of users have returned across multiple weeks."
+      "body": "24% of users have returned across multiple weeks."
     },
     {
       "title": "Most engaged recently",
@@ -1403,7 +1403,7 @@
       {
         "date": "2026-12-26",
         "label": "Dec 26",
-        "count": 0
+        "count": 1
       }
     ],
     "dailyCardImages": [
@@ -1555,7 +1555,7 @@
       {
         "date": "2026-12-26",
         "label": "Dec 26",
-        "count": 0
+        "count": 1
       }
     ],
     "totalUsers": [
