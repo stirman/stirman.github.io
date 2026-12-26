@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T23:01:08Z",
-  "generatedAtHuman": "Dec 25, 2026 at 03:01 PM PST",
+  "generatedAt": "2026-12-26T02:01:12Z",
+  "generatedAtHuman": "Dec 25, 2026 at 06:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -12,9 +12,9 @@
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 21,
-    "insights30": 25,
-    "entries30": 48,
-    "cardImages30": 9
+    "insights30": 26,
+    "entries30": 50,
+    "cardImages30": 10
   },
   "users": [
     {
@@ -386,12 +386,12 @@
       "displayName": "Elery Capri",
       "email": "zhps74nv65@privaterelay.appleid.com",
       "createdAt": "2026-12-22T21:04:30Z",
-      "lastLoginAt": "2026-12-24T18:16:02Z",
-      "lastActiveAt": "2026-12-24T18:16:02Z",
+      "lastLoginAt": "2026-12-26T00:37:05Z",
+      "lastActiveAt": "2026-12-26T00:37:05Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 3,
-      "cardImages30": 3,
+      "insights30": 4,
+      "cardImages30": 4,
       "retained": false
     },
     {
@@ -1246,7 +1246,7 @@
     },
     {
       "title": "Most engaged recently",
-      "body": "Madeleine Monde, Cassandra Stirman, Miquelle Hardy generated the most insights in the last 30 days."
+      "body": "Madeleine Monde, Cassandra Stirman, Elery Capri generated the most insights in the last 30 days."
     },
     {
       "title": "Win-back opportunity",
@@ -1255,11 +1255,6 @@
   ],
   "series": {
     "dailyInsights": [
-      {
-        "date": "2026-11-26",
-        "label": "Nov 26",
-        "count": 0
-      },
       {
         "date": "2026-11-27",
         "label": "Nov 27",
@@ -1403,15 +1398,15 @@
       {
         "date": "2026-12-25",
         "label": "Dec 25",
+        "count": 1
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Dec 26",
         "count": 0
       }
     ],
     "dailyCardImages": [
-      {
-        "date": "2026-11-26",
-        "label": "Nov 26",
-        "count": 0
-      },
       {
         "date": "2026-11-27",
         "label": "Nov 27",
@@ -1555,6 +1550,11 @@
       {
         "date": "2026-12-25",
         "label": "Dec 25",
+        "count": 1
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Dec 26",
         "count": 0
       }
     ],
@@ -2798,17 +2798,14 @@
         "date": "2026-12-25",
         "label": "Dec 25",
         "count": 91
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Dec 26",
+        "count": 91
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-26",
-        "label": "Nov 26",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-27",
         "label": "Nov 27",
@@ -3036,6 +3033,14 @@
       {
         "date": "2026-12-25",
         "label": "Dec 25",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Dec 26",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3125,14 +3130,6 @@
     ],
     "daily": [
       {
-        "date": "2026-11-26",
-        "label": "Nov 26",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
-      {
         "date": "2026-11-27",
         "label": "Nov 27",
         "textDollars": 0.0,
@@ -3359,6 +3356,14 @@
       {
         "date": "2026-12-25",
         "label": "Dec 25",
+        "textDollars": 0.0,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.0
+      },
+      {
+        "date": "2026-12-26",
+        "label": "Dec 26",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
