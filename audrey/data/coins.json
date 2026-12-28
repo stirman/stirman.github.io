@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:39:40.850080+00:00",
+  "updatedAt": "2026-12-28T11:38:43.800325+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -3245,8 +3245,8 @@
       "id": "TBBFVPE",
       "name": "Audrey’s Heart",
       "color": "#d4a017",
-      "status": "In the hands of Hoppels.",
-      "distanceMiles": 13786.7,
+      "status": "In Geocache",
+      "distanceMiles": 14034.5,
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBBFVPE",
       "logs": [
         {
@@ -3404,6 +3404,21 @@
             "provider": "OpenAI Codex",
             "machineGenerated": true
           }
+        },
+        {
+          "id": "TL28CNKX2",
+          "date": "2026-12-28",
+          "type": "Dropped Off",
+          "text": "",
+          "event": "Hoppels placed it in Geocache",
+          "cacheName": "Geocache",
+          "cacheUrl": "https://www.geocaching.com/geocache/GC40",
+          "location": "Namur, Belgium",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28CNKX2",
+          "lat": 50.4665284,
+          "lon": 4.8661892,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Namur%2C+Belgium&format=json&limit=1"
         }
       ],
       "familyMiles": 0
