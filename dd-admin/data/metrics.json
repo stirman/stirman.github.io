@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T23:01:12Z",
-  "generatedAtHuman": "Dec 27, 2026 at 03:01 PM PST",
+  "generatedAt": "2026-12-28T02:01:11Z",
+  "generatedAtHuman": "Dec 27, 2026 at 06:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -13,7 +13,7 @@
     "grantedPremium": 13,
     "retainedUsers": 22,
     "insights30": 29,
-    "entries30": 54,
+    "entries30": 56,
     "cardImages30": 12
   },
   "users": [
@@ -386,8 +386,8 @@
       "displayName": "Elery Capri",
       "email": "zhps74nv65@privaterelay.appleid.com",
       "createdAt": "2026-12-22T21:04:30Z",
-      "lastLoginAt": "2026-12-27T22:34:36Z",
-      "lastActiveAt": "2026-12-27T22:34:36Z",
+      "lastLoginAt": "2026-12-28T00:13:08Z",
+      "lastActiveAt": "2026-12-28T00:13:08Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
       "insights30": 6,
@@ -1256,11 +1256,6 @@
   "series": {
     "dailyInsights": [
       {
-        "date": "2026-11-28",
-        "label": "Nov 28",
-        "count": 0
-      },
-      {
         "date": "2026-11-29",
         "label": "Nov 29",
         "count": 1
@@ -1404,14 +1399,14 @@
         "date": "2026-12-27",
         "label": "Dec 27",
         "count": 1
+      },
+      {
+        "date": "2026-12-28",
+        "label": "Dec 28",
+        "count": 0
       }
     ],
     "dailyCardImages": [
-      {
-        "date": "2026-11-28",
-        "label": "Nov 28",
-        "count": 0
-      },
       {
         "date": "2026-11-29",
         "label": "Nov 29",
@@ -1555,6 +1550,11 @@
       {
         "date": "2026-12-27",
         "label": "Dec 27",
+        "count": 0
+      },
+      {
+        "date": "2026-12-28",
+        "label": "Dec 28",
         "count": 0
       }
     ],
@@ -2808,17 +2808,14 @@
         "date": "2026-12-27",
         "label": "Dec 27",
         "count": 91
+      },
+      {
+        "date": "2026-12-28",
+        "label": "Dec 28",
+        "count": 91
       }
     ],
     "dailyCosts": [
-      {
-        "date": "2026-11-28",
-        "label": "Nov 28",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
       {
         "date": "2026-11-29",
         "label": "Nov 29",
@@ -3046,6 +3043,14 @@
       {
         "date": "2026-12-27",
         "label": "Dec 27",
+        "textDollars": 0.001,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.001
+      },
+      {
+        "date": "2026-12-28",
+        "label": "Dec 28",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3055,8 +3060,8 @@
   },
   "costs": {
     "available": true,
-    "totalDollars": 0.9144,
-    "textDollars": 0.0147,
+    "totalDollars": 0.9155,
+    "textDollars": 0.0157,
     "imageDollars": 0.8908,
     "otherDollars": 0.0089,
     "byLineItem": [
@@ -3078,11 +3083,11 @@
       },
       {
         "name": "gpt-4o-mini-2024-07-18, input",
-        "dollars": 0.0086
+        "dollars": 0.0092
       },
       {
         "name": "gpt-4o-mini-2024-07-18, output",
-        "dollars": 0.0061
+        "dollars": 0.0065
       },
       {
         "name": "gpt-6-luna, cache writes",
@@ -3135,14 +3140,6 @@
     ],
     "daily": [
       {
-        "date": "2026-11-28",
-        "label": "Nov 28",
-        "textDollars": 0.0,
-        "imageDollars": 0.0,
-        "otherDollars": 0.0,
-        "totalDollars": 0.0
-      },
-      {
         "date": "2026-11-29",
         "label": "Nov 29",
         "textDollars": 0.0,
@@ -3369,6 +3366,14 @@
       {
         "date": "2026-12-27",
         "label": "Dec 27",
+        "textDollars": 0.001,
+        "imageDollars": 0.0,
+        "otherDollars": 0.0,
+        "totalDollars": 0.001
+      },
+      {
+        "date": "2026-12-28",
+        "label": "Dec 28",
         "textDollars": 0.0,
         "imageDollars": 0.0,
         "otherDollars": 0.0,
@@ -3378,6 +3383,6 @@
     "error": null,
     "subscriptionPrice": 7.99,
     "estimatedRevenue": 63.92,
-    "grossMargin": 63.01
+    "grossMargin": 63.0
   }
 }
