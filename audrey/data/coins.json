@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:38:51.795740+00:00",
+  "updatedAt": "2026-12-28T23:38:51.801003+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -2283,8 +2283,8 @@
       "id": "TBB8FX6",
       "name": "Audrey’s Heart",
       "color": "#ba7859",
-      "status": "In Trees Cheeks",
-      "distanceMiles": 1642.6,
+      "status": "In U.S. Boundary Cache",
+      "distanceMiles": 1883.3,
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBB8FX6",
       "logs": [
         {
@@ -2317,6 +2317,37 @@
           "lon": -94.9329898,
           "precision": "Approximate city / region center, not cache coordinates",
           "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Livingston%2C+Texas%2C+United+States&format=json&limit=1"
+        },
+        {
+          "id": "TL28CX1ZC",
+          "date": "2026-12-28",
+          "type": "Retrieve It from a Cache",
+          "text": "Broken Bow, OK - Beavers Bend State Park",
+          "event": "jackiebooth13 retrieved it from Trees Cheeks",
+          "cacheName": "Trees Cheeks",
+          "cacheUrl": "https://www.geocaching.com/geocache/GCBH36Q",
+          "location": "Livingston, Texas, United States",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28CX1ZC",
+          "locationBasis": "Livingston supplied by Jason; placement verified in public trackable log",
+          "lat": 30.711029,
+          "lon": -94.9329898,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Livingston%2C+Texas%2C+United+States&format=json&limit=1"
+        },
+        {
+          "id": "TL28CX2AG",
+          "date": "2026-12-28",
+          "type": "Dropped Off",
+          "text": "",
+          "event": "jackiebooth13 placed it in U.S. Boundary Cache",
+          "cacheName": "U.S. Boundary Cache",
+          "cacheUrl": "https://www.geocaching.com/geocache/GC8F0AR",
+          "location": "Oklahoma",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28CX2AG",
+          "lat": 34.9550817,
+          "lon": -97.2684063,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Oklahoma&format=json&limit=1"
         }
       ],
       "familyMiles": 0
