@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T20:01:14Z",
-  "generatedAtHuman": "Dec 28, 2026 at 12:01 PM PST",
+  "generatedAt": "2026-12-28T23:01:17Z",
+  "generatedAtHuman": "Dec 28, 2026 at 03:01 PM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -11,9 +11,9 @@
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
-    "retainedUsers": 22,
-    "insights30": 29,
-    "entries30": 58,
+    "retainedUsers": 23,
+    "insights30": 30,
+    "entries30": 60,
     "cardImages30": 13
   },
   "users": [
@@ -386,13 +386,13 @@
       "displayName": "Elery Capri",
       "email": "zhps74nv65@privaterelay.appleid.com",
       "createdAt": "2026-12-22T21:04:30Z",
-      "lastLoginAt": "2026-12-28T03:55:56Z",
-      "lastActiveAt": "2026-12-28T03:55:56Z",
+      "lastLoginAt": "2026-12-28T21:12:21Z",
+      "lastActiveAt": "2026-12-28T21:12:21Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 6,
+      "insights30": 7,
       "cardImages30": 6,
-      "retained": false
+      "retained": true
     },
     {
       "id": "BzPuQeEVgOVfI7j3tXH4RORAyTD3",
@@ -1242,7 +1242,7 @@
     },
     {
       "title": "Retention pulse",
-      "body": "24% of users have returned across multiple weeks."
+      "body": "25% of users have returned across multiple weeks."
     },
     {
       "title": "Most engaged recently",
@@ -1403,7 +1403,7 @@
       {
         "date": "2026-12-28",
         "label": "Dec 28",
-        "count": 0
+        "count": 1
       }
     ],
     "dailyCardImages": [
