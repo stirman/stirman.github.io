@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T05:00:58Z",
-  "generatedAtHuman": "Dec 27, 2026 at 09:00 PM PST",
+  "generatedAt": "2026-12-28T11:01:16Z",
+  "generatedAtHuman": "Dec 28, 2026 at 03:01 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -14,7 +14,7 @@
     "retainedUsers": 22,
     "insights30": 29,
     "entries30": 58,
-    "cardImages30": 12
+    "cardImages30": 13
   },
   "users": [
     {
@@ -391,7 +391,7 @@
       "isPaidSubscriber": false,
       "grantedPremium": false,
       "insights30": 6,
-      "cardImages30": 5,
+      "cardImages30": 6,
       "retained": false
     },
     {
@@ -1550,7 +1550,7 @@
       {
         "date": "2026-12-27",
         "label": "Dec 27",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-12-28",
