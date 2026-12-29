@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T11:00:57Z",
-  "generatedAtHuman": "Dec 29, 2026 at 03:00 AM PST",
+  "generatedAt": "2026-12-29T14:01:27Z",
+  "generatedAtHuman": "Dec 29, 2026 at 06:01 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
@@ -3048,10 +3048,10 @@
       {
         "date": "2026-12-28",
         "label": "Dec 28",
-        "textDollars": 0.0026,
+        "textDollars": 0.0031,
         "imageDollars": 0.0501,
         "otherDollars": 0.0,
-        "totalDollars": 0.0528
+        "totalDollars": 0.0533
       },
       {
         "date": "2026-12-29",
@@ -3065,8 +3065,8 @@
   },
   "costs": {
     "available": true,
-    "totalDollars": 0.9682,
-    "textDollars": 0.0184,
+    "totalDollars": 0.9687,
+    "textDollars": 0.0189,
     "imageDollars": 0.9409,
     "otherDollars": 0.0089,
     "byLineItem": [
@@ -3088,11 +3088,11 @@
       },
       {
         "name": "gpt-4o-mini-2024-07-18, input",
-        "dollars": 0.0107
+        "dollars": 0.011
       },
       {
         "name": "gpt-4o-mini-2024-07-18, output",
-        "dollars": 0.0077
+        "dollars": 0.0079
       },
       {
         "name": "gpt-6-luna, cache writes",
@@ -3371,10 +3371,10 @@
       {
         "date": "2026-12-28",
         "label": "Dec 28",
-        "textDollars": 0.0026,
+        "textDollars": 0.0031,
         "imageDollars": 0.0501,
         "otherDollars": 0.0,
-        "totalDollars": 0.0528
+        "totalDollars": 0.0533
       },
       {
         "date": "2026-12-29",
