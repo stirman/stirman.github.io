@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:38:38.376466+00:00",
+  "updatedAt": "2026-12-29T15:38:40.361112+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -3277,7 +3277,7 @@
       "name": "Audrey’s Heart",
       "color": "#d4a017",
       "status": "In the hands of Mamfilissa.",
-      "distanceMiles": 14036.3,
+      "distanceMiles": 14044.7,
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBBFVPE",
       "logs": [
         {
@@ -3507,6 +3507,21 @@
           "cacheUrl": "https://www.geocaching.com/geocache/GC60MEV",
           "location": "Luxembourg, Belgium",
           "sourceUrl": "https://www.geocaching.com/live/log/TL28CRJY3",
+          "lat": 49.9638005,
+          "lon": 5.4398019,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Luxembourg%2C+Belgium&format=json&limit=1"
+        },
+        {
+          "id": "TL28D2QRG",
+          "date": "2026-12-29",
+          "type": "Visited",
+          "text": "",
+          "event": "Mamfilissa took it to Vers les étoiles",
+          "cacheName": "Vers les étoiles",
+          "cacheUrl": "https://www.geocaching.com/geocache/GCAM4MC",
+          "location": "Luxembourg, Belgium",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28D2QRG",
           "lat": 49.9638005,
           "lon": 5.4398019,
           "precision": "Approximate city / region center, not cache coordinates",
