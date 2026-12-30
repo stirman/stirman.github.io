@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-30T02:01:16Z",
-  "generatedAtHuman": "Dec 29, 2026 at 06:01 PM PST",
+  "generatedAt": "2026-12-30T08:01:11Z",
+  "generatedAtHuman": "Dec 30, 2026 at 12:01 AM PST",
   "source": "scheduled-cache",
   "refreshCadenceMinutes": 180,
   "overview": {
     "totalUsers": 93,
     "launchUsers": 89,
-    "active7": 2,
+    "active7": 3,
     "active30": 10,
     "premium": 21,
     "paidSubscribers": 8,
     "grantedPremium": 13,
     "retainedUsers": 23,
-    "insights30": 30,
-    "entries30": 65,
-    "cardImages30": 13
+    "insights30": 31,
+    "entries30": 67,
+    "cardImages30": 14
   },
   "users": [
     {
@@ -386,12 +386,12 @@
       "displayName": "Elery Capri",
       "email": "zhps74nv65@privaterelay.appleid.com",
       "createdAt": "2026-12-22T21:04:30Z",
-      "lastLoginAt": "2026-12-30T01:09:45Z",
-      "lastActiveAt": "2026-12-30T01:09:45Z",
+      "lastLoginAt": "2026-12-30T03:43:04Z",
+      "lastActiveAt": "2026-12-30T03:43:04Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
       "insights30": 8,
-      "cardImages30": 7,
+      "cardImages30": 8,
       "retained": true
     },
     {
@@ -958,11 +958,11 @@
       "displayName": "Miquelle Hardy",
       "email": "hs2c8wryfg@privaterelay.appleid.com",
       "createdAt": "2026-06-18T00:56:55Z",
-      "lastLoginAt": "2026-12-23T18:46:58Z",
-      "lastActiveAt": "2026-12-23T18:46:58Z",
+      "lastLoginAt": "2026-12-30T05:41:03Z",
+      "lastActiveAt": "2026-12-30T05:41:03Z",
       "isPaidSubscriber": false,
       "grantedPremium": false,
-      "insights30": 4,
+      "insights30": 5,
       "cardImages30": 2,
       "retained": true
     },
@@ -1398,7 +1398,7 @@
       {
         "date": "2026-12-29",
         "label": "Dec 29",
-        "count": 2
+        "count": 3
       },
       {
         "date": "2026-12-30",
@@ -1550,7 +1550,7 @@
       {
         "date": "2026-12-29",
         "label": "Dec 29",
-        "count": 0
+        "count": 1
       },
       {
         "date": "2026-12-30",
