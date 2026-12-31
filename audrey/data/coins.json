@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:38:43.897950+00:00",
+  "updatedAt": "2026-12-31T13:38:50.740354+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -3277,7 +3277,7 @@
       "name": "Audrey’s Heart",
       "color": "#d4a017",
       "status": "In the hands of Mamfilissa.",
-      "distanceMiles": 14132.2,
+      "distanceMiles": 14132.9,
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBBFVPE",
       "logs": [
         {
@@ -3552,6 +3552,36 @@
           "cacheUrl": "https://www.geocaching.com/geocache/GC5PEHX",
           "location": "Rheinland-Pfalz, Germany",
           "sourceUrl": "https://www.geocaching.com/live/log/TL28DM54D",
+          "lat": 49.9531599,
+          "lon": 7.310646,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Rheinland-Pfalz%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL28DM5GJ",
+          "date": "2026-12-31",
+          "type": "Visited",
+          "text": "",
+          "event": "Mamfilissa took it to Schöne Aussicht",
+          "cacheName": "Schöne Aussicht",
+          "cacheUrl": "https://www.geocaching.com/geocache/GC5PEJ6",
+          "location": "Rheinland-Pfalz, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28DM5GJ",
+          "lat": 49.9531599,
+          "lon": 7.310646,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Rheinland-Pfalz%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL28DM788",
+          "date": "2026-12-31",
+          "type": "Visited",
+          "text": "",
+          "event": "Mamfilissa took it to Zwergenschatz",
+          "cacheName": "Zwergenschatz",
+          "cacheUrl": "https://www.geocaching.com/geocache/GC5PEH6",
+          "location": "Rheinland-Pfalz, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28DM788",
           "lat": 49.9531599,
           "lon": 7.310646,
           "precision": "Approximate city / region center, not cache coordinates",
