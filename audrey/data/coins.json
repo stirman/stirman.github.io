@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:38:39.949852+00:00",
+  "updatedAt": "2027-01-01T17:38:42.896646+00:00",
   "mapAccuracy": "Regional overview only. Exact cache coordinates require Geocaching sign-in. Lines connect approximate place centers, not actual travel paths.",
   "inputCount": 20,
   "uniqueTrackableCount": 20,
@@ -3277,7 +3277,7 @@
       "name": "Audrey’s Heart",
       "color": "#d4a017",
       "status": "In the hands of Mamfilissa.",
-      "distanceMiles": 14156.8,
+      "distanceMiles": 14160.0,
       "sourceUrl": "https://www.geocaching.com/track/details.aspx?tracker=TBBFVPE",
       "logs": [
         {
@@ -3672,6 +3672,21 @@
           "cacheUrl": "https://www.geocaching.com/geocache/GCC1499",
           "location": "Rheinland-Pfalz, Germany",
           "sourceUrl": "https://www.geocaching.com/live/log/TL28DZR03",
+          "lat": 49.9531599,
+          "lon": 7.310646,
+          "precision": "Approximate city / region center, not cache coordinates",
+          "coordinateSource": "https://nominatim.openstreetmap.org/search?q=Rheinland-Pfalz%2C+Germany&format=json&limit=1"
+        },
+        {
+          "id": "TL28E2XXM",
+          "date": "2027-01-01",
+          "type": "Visited",
+          "text": "",
+          "event": "Mamfilissa took it to 16. Dauner Kurzevent - Hallo 2027",
+          "cacheName": "16. Dauner Kurzevent - Hallo 2027",
+          "cacheUrl": "https://www.geocaching.com/geocache/GCBZ3X2",
+          "location": "Rheinland-Pfalz, Germany",
+          "sourceUrl": "https://www.geocaching.com/live/log/TL28E2XXM",
           "lat": 49.9531599,
           "lon": 7.310646,
           "precision": "Approximate city / region center, not cache coordinates",
